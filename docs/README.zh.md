@@ -12,6 +12,27 @@
 
 </div>
 
+<details>
+<summary>📊 架构说明、配图与安装方式（点击展开）</summary>
+
+<p align="center">
+  <img src="../assets/banner.zh.svg" alt="anything-skill architecture" width="900" />
+</p>
+
+这张图展示了需求如何通过 `catalog.json` 匹配到合适的 skill、安装并移交执行。
+
+一行命令安装，或让 Agent 帮你安装：
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+</details>
+
 ## 📚 技能列表
 
 收录 55 个面向 AI Agent 的 Skill、Skill 包、CLI + Skill、MCP 工具与 skill 生成器。按 GitHub star 数降序排列，数据快照为 2026-12-07。
