@@ -1,0 +1,449 @@
+{
+  "schema_version": "1.0",
+  "name": "anything-skill",
+  "snapshot_at": "2026-12-07",
+  "source": "GitHub REST API: search/repositories?q=anything+in:name&sort=stars&order=desc",
+  "note": "stars 为快照值；按 stars 降序排列。仅供路由匹配，不替代上游 README。",
+  "entries": [
+    {
+      "repo": "morluto/rea",
+      "stars": 491524,
+      "form": "Skill/CLI",
+      "category": "逆向",
+      "intents": ["逆向任意应用", "分析原生二进制", "复刻闭源软件", "reverse engineering"],
+      "summary": "逆向任意应用与原生二进制，从行为分析到复刻重构；生态核心项目"
+    },
+    {
+      "repo": "Egonex-AI/Understand-Anything",
+      "stars": 95672,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["理解代码库", "生成知识图谱", "代码问答"],
+      "summary": "把任意代码转成可交互知识图谱，支持检索、问答与多端 Agent"
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "stars": 71517,
+      "form": "CLI/Skill",
+      "category": "元能力",
+      "intents": ["把软件变成 Agent 原生 CLI", "生成 CLI", "软件 Agent 化"],
+      "summary": "把任意软件改造成 Agent 原生 CLI 的生成器与 CLI Hub"
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "stars": 49621,
+      "form": "CLI/Skill",
+      "category": "逆向",
+      "intents": ["理解任意软件原理", "复刻软件", "从零实现"],
+      "summary": "理解任意软件的工作原理，并用自己的代码复刻实现"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "stars": 14716,
+      "form": "Skill/CLI",
+      "category": "逆向",
+      "intents": ["重写为 Rust", "代码移植", "渐进式重写并验证", "rust rewrite"],
+      "summary": "渐进式把任意语言应用重写为 Rust，逐步对比验证行为一致性"
+    },
+    {
+      "repo": "htdt/godogen",
+      "stars": 7568,
+      "form": "Skill",
+      "category": "创作",
+      "intents": ["游戏开发", "游戏引擎", "Godot 技能"],
+      "summary": "面向 Claude Code / Codex 的游戏开发与引擎渲染技能集"
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "stars": 6826,
+      "form": "Skill/CLI",
+      "category": "逆向",
+      "intents": ["性能优化", "热点函数移植", "把慢代码重写为 Rust"],
+      "summary": "只重写最慢的 5%：性能剖析、热点函数移植与等价验证"
+    },
+    {
+      "repo": "joeseesun/qiaomu-anything-to-notebooklm",
+      "stars": 6646,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["公众号文章转播客", "多源内容处理", "生成 PPT 思维导图测验", "NotebookLM"],
+      "summary": "公众号/网页/YouTube/PDF 等多源内容 → 播客、PPT、思维导图、测验"
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "stars": 5996,
+      "form": "Skill/引擎",
+      "category": "创作",
+      "intents": ["生成视频", "生成动效", "生成 3D", "生成游戏", "渲染引擎"],
+      "summary": "Render Anything Engine：用自然语言生成视频、动效、3D 与游戏"
+    },
+    {
+      "repo": "aicodeking/leanrea",
+      "stars": 5396,
+      "form": "Skill",
+      "category": "逆向",
+      "intents": ["轻量逆向", "REA 替代方案", "无 MCP 逆向"],
+      "summary": "8 KB 轻量 REA 替代方案，纯 CLI、无 MCP，更快更省"
+    },
+    {
+      "repo": "goodnight000/api-anything",
+      "stars": 4289,
+      "form": "CLI/Skill",
+      "category": "集成",
+      "intents": ["把网站变成 API", "网站自动化接口", "Agent 调用网站"],
+      "summary": "把任意网站变成 Agent 可调用的 API，站点变更后可自愈"
+    },
+    {
+      "repo": "Mouseww/anything-analyzer",
+      "stars": 3965,
+      "form": "CLI/MCP",
+      "category": "集成",
+      "intents": ["抓包", "MITM 代理", "协议分析", "MCP Server"],
+      "summary": "浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server"
+    },
+    {
+      "repo": "Vincentwei1021/anything2explainer",
+      "stars": 3928,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["主题生成讲解视频", "配音字幕", "动效讲解"],
+      "summary": "任意主题 → 带配音与字幕的黑底动效讲解视频"
+    },
+    {
+      "repo": "yb2460/harness-anything",
+      "stars": 3329,
+      "form": "CLI/MCP",
+      "category": "集成",
+      "intents": ["控制桌面软件", "WPS Office PowerPoint 自动化", "Zotero 管理", "Photoshop 自动化"],
+      "summary": "WPS / Office / Zotero / Photoshop 等软件的 Agent 控制中枢"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "stars": 3198,
+      "form": "Skill",
+      "category": "质量",
+      "intents": ["移除 AI 味 UI", "UI UX 审查", "设计质量修复"],
+      "summary": "识别并修复 Web / App 中「一眼 AI 味」的 UI 与 UX"
+    },
+    {
+      "repo": "cranebeaker/coop-anything",
+      "stars": 2281,
+      "form": "MCP/Skill",
+      "category": "创作",
+      "intents": ["游戏联机改造", "单人游戏转合作", "游戏逆向"],
+      "summary": "让 Agent 逆向单人游戏并改造为联机/分屏合作模式"
+    },
+    {
+      "repo": "DreambigOu/ELI5",
+      "stars": 2271,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["通俗解释", "给小孩讲", "跨受众讲解", "ELI5"],
+      "summary": "面向儿童、经理、工程师等不同受众的任意主题通俗解释"
+    },
+    {
+      "repo": "NabilRFG12/Reverse-Engineer-anything",
+      "stars": 1411,
+      "form": "工具/Skill",
+      "category": "逆向",
+      "intents": ["Agent 逆向工程", "二进制分析", "复刻应用"],
+      "summary": "Agent 驱动的逆向工程：从应用行为到原生二进制"
+    },
+    {
+      "repo": "nexu-io/motion-anything",
+      "stars": 1157,
+      "form": "引擎/Skill",
+      "category": "创作",
+      "intents": ["生成动画", "动效引擎", "对话式动画"],
+      "summary": "对话式动效引擎：描述感受即可生成动画"
+    },
+    {
+      "repo": "AIshihzong/awesome-reverse-engineer-anything",
+      "stars": 1153,
+      "form": "索引",
+      "category": "索引",
+      "intents": ["REA 案例", "逆向工程案例库", "开源复刻清单"],
+      "summary": "双语 REA 逆向案例精选，逐条核验是否真正使用 REA"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "stars": 1043,
+      "form": "MCP/插件",
+      "category": "质量",
+      "intents": ["代码安全审查", "Agent 安全", "漏洞扫描", "安全规则"],
+      "summary": "代码与 Agent 安全审查：110 条规则、9 种语言、MCP / GitHub Action"
+    },
+    {
+      "repo": "HelpCode-ai/anythingmcp",
+      "stars": 858,
+      "form": "MCP",
+      "category": "集成",
+      "intents": ["MCP 网关", "企业连接器", "API 数据库集成", "Agent 治理"],
+      "summary": "企业 Agent Harness 与 MCP 网关，600+ 连接器与治理能力"
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "stars": 829,
+      "form": "工具",
+      "category": "创作",
+      "intents": ["玩游戏学知识", "游戏化学习"],
+      "summary": "玩游戏学任意知识"
+    },
+    {
+      "repo": "ChenChenyaqi/learn-anything",
+      "stars": 586,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["学习任意学科", "苏格拉底式学习", "TDD 式练习"],
+      "summary": "递归式学习系统：苏格拉底式深挖 + TDD 式练习"
+    },
+    {
+      "repo": "EL4CTEO/shrink-anything",
+      "stars": 575,
+      "form": "Skill/CLI",
+      "category": "逆向",
+      "intents": ["删除死代码", "清理依赖", "精简代码库"],
+      "summary": "删除死代码、依赖与资源，仅在测试仍通过时保留每次删减"
+    },
+    {
+      "repo": "gokayfem/image-to-sculpt",
+      "stars": 566,
+      "form": "Skill",
+      "category": "创作",
+      "intents": ["图片转 3D", "雕塑生成", "Blender 建模"],
+      "summary": "一张图片 → 按图校准的 3D 雕塑，含 Blender 回放与延时摄影"
+    },
+    {
+      "repo": "Fanqi89/dsh-craft-anything",
+      "stars": 525,
+      "form": "插件",
+      "category": "逆向",
+      "intents": ["DeepSeek Harness 插件", "craft-anything 接入", "MCP 桥"],
+      "summary": "把 craft-anything 接入 DeepSeek Harness 的 MCP 桥"
+    },
+    {
+      "repo": "QuZhan51496/paper2anything",
+      "stars": 519,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["论文转 PPT", "论文转海报", "论文转公众号", "论文转网页"],
+      "summary": "论文 PDF → 幻灯片、海报、网页、小红书帖、公众号文章"
+    },
+    {
+      "repo": "AgentSkillOS/SkillAnything",
+      "stars": 486,
+      "form": "CLI/Skill",
+      "category": "元能力",
+      "intents": ["自动生成 Skill", "软件 Skill 化", "Skill 生成器"],
+      "summary": "把任意软件自动生成生产级 Agent Skill"
+    },
+    {
+      "repo": "maluramichael/awesome-reverse-engineer-anything",
+      "stars": 485,
+      "form": "索引",
+      "category": "索引",
+      "intents": ["逆向项目榜", "逆向趋势", "REA 项目发现"],
+      "summary": "逆向工程趋势项目榜，每日刷新 star 趋势"
+    },
+    {
+      "repo": "SYuan03/Skill-Anything",
+      "stars": 361,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["任意材料转学习包", "生成测验", "间隔重复", "学习材料处理"],
+      "summary": "任意来源（PDF/视频/网页/音频）→ 含测验与间隔重复的交互学习包"
+    },
+    {
+      "repo": "Li-Evan/BloomTutor",
+      "stars": 350,
+      "form": "Skill/应用",
+      "category": "内容",
+      "intents": ["AI 家教", "个性化学习", "自适应课程"],
+      "summary": "开源 AI 家教：苏格拉底式自适应课程与自托管 Web 应用"
+    },
+    {
+      "repo": "cmu-l3/gym-anything",
+      "stars": 311,
+      "form": "CLI",
+      "category": "元能力",
+      "intents": ["软件转 Agent 环境", "Agent 训练环境", "gym"],
+      "summary": "把任意软件变成 Agent 可训练的环境"
+    },
+    {
+      "repo": "nengong/download-anything",
+      "stars": 283,
+      "form": "CLI/Skill",
+      "category": "集成",
+      "intents": ["下载视频", "下载网盘文件", "下载论文图书", "下载归档"],
+      "summary": "面向 Agent 与终端的全能下载归档：视频、文档、网盘、音乐、论文、图书"
+    },
+    {
+      "repo": "ItamarZand88/CLI-Anything-WEB",
+      "stars": 258,
+      "form": "插件",
+      "category": "元能力",
+      "intents": ["Web 应用生成 CLI", "Python CLI 生成", "Claude Code 插件"],
+      "summary": "为任意 Web 应用生成生产级 Python CLI 的 Claude Code 插件"
+    },
+    {
+      "repo": "read2017/learn-anything-with-AI",
+      "stars": 209,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["项目驱动学习", "掌握检验", "学科学习"],
+      "summary": "项目驱动 + 权威来源校验，掌握任意学科的可复用技能"
+    },
+    {
+      "repo": "Speedrunlab/reverse-engineer-anything-self-learning-loop",
+      "stars": 159,
+      "form": "Skill",
+      "category": "逆向",
+      "intents": ["逆向自学习", "复刻并对比", "修复差异"],
+      "summary": "分析 → 复刻 → 对比 → 修复的逆向自学习闭环"
+    },
+    {
+      "repo": "PiaoyangGuohai1/cli-anything-zotero",
+      "stars": 143,
+      "form": "CLI/MCP",
+      "category": "集成",
+      "intents": ["Zotero 自动化", "文献库管理", "BibTeX"],
+      "summary": "Zotero 70+ CLI 命令，让 AI 管理文献库"
+    },
+    {
+      "repo": "AetherLabsAI/GameAnything",
+      "stars": 141,
+      "form": "Skill",
+      "category": "创作",
+      "intents": ["照片转游戏世界", "素材生成游戏", "游戏化回忆"],
+      "summary": "把照片、视频、小说等任意素材变成可玩的游戏世界"
+    },
+    {
+      "repo": "giveen/decomp.anything",
+      "stars": 118,
+      "form": "工具",
+      "category": "逆向",
+      "intents": ["反编译", "Windows PE 匹配", "REA MCP 桥"],
+      "summary": "decomp.wtf 分支：PE 匹配、MinGW/clang-cl 工具链、可选 REA MCP 桥"
+    },
+    {
+      "repo": "paveldevyatov/refund-anything-ai-prompt",
+      "stars": 106,
+      "form": "Prompt/Skill",
+      "category": "其他",
+      "intents": ["退款谈判", "维权函件", "消费纠纷"],
+      "summary": "退款谈判 Agent 技能：礼貌函件到升级路径"
+    },
+    {
+      "repo": "boracomet/go-anything",
+      "stars": 101,
+      "form": "Skill/CLI",
+      "category": "逆向",
+      "intents": ["重写为 Go", "代码移植", "渐进式重写"],
+      "summary": "渐进式把应用重写为 Go 并逐步验证行为"
+    },
+    {
+      "repo": "smartworldarafath/REA_Skill",
+      "stars": 80,
+      "form": "Skill",
+      "category": "逆向",
+      "intents": ["REA 技能包", "逆向提示词", "逆向合集"],
+      "summary": "21 个 REA 技能 + 500 条提示词合集"
+    },
+    {
+      "repo": "Jasper0122/CLI-Anything-Arcgis-Pro",
+      "stars": 74,
+      "form": "CLI/MCP",
+      "category": "元能力",
+      "intents": ["ArcGIS Pro CLI", "GIS 自动化", "MCP 桥"],
+      "summary": "ArcGIS Pro 的 Agent 原生 CLI 与实时 MCP 桥"
+    },
+    {
+      "repo": "gabrielekarra/mcp-anything",
+      "stars": 70,
+      "form": "CLI/MCP",
+      "category": "集成",
+      "intents": ["MCP 服务器评估", "从 OpenAPI 生成 MCP", "Agent 友好度"],
+      "summary": "评估任意 MCP 服务器的 Agent 友好度，也可从 OpenAPI 生成服务器"
+    },
+    {
+      "repo": "Artesiana/bridge-anything",
+      "stars": 63,
+      "form": "Skill",
+      "category": "集成",
+      "intents": ["无 API 软件接入", "构建 REST 桥", "构建 MCP 桥"],
+      "summary": "为无 API 的软件构建 REST / MCP / CLI 数据桥"
+    },
+    {
+      "repo": "ojspace/md-anything",
+      "stars": 52,
+      "form": "CLI/MCP",
+      "category": "集成",
+      "intents": ["文件转 Markdown", "文档 AI 预处理", "Markdown JSON 转换"],
+      "summary": "任意文件 → AI 友好的 Markdown + JSON"
+    },
+    {
+      "repo": "valorisa/Reverse-Engineer-Anything",
+      "stars": 51,
+      "form": "教程",
+      "category": "索引",
+      "intents": ["REA 法语教程", "逆向教学", "二进制分析入门"],
+      "summary": "法语 REA 教学指南：用编码 Agent 分析应用与二进制"
+    },
+    {
+      "repo": "ttttccxxui/AnythingButLaw",
+      "stars": 47,
+      "form": "Skill",
+      "category": "其他",
+      "intents": ["律师业务分析", "决策分析", "合同设计"],
+      "summary": "面向律师的 9 个非法律业务分析框架"
+    },
+    {
+      "repo": "vesperchinn/learn-anything-skill",
+      "stars": 28,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["多语言学习教练", "引导式学习", "学习技能包"],
+      "summary": "多语言 Agent 技能包：引导式学习教练"
+    },
+    {
+      "repo": "Nar101/learn-anything",
+      "stars": 22,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["自适应学习", "学习练习检验", "学习 Skill"],
+      "summary": "自适应学习 Skill：学习、练习与掌握检验"
+    },
+    {
+      "repo": "dunialabs/kimbap",
+      "stars": 16,
+      "form": "CLI",
+      "category": "元能力",
+      "intents": ["任意软件转 CLI", "安全 CLI 生成", "Agent 工具化"],
+      "summary": "把任意东西安全地变成 Agent 可用的 CLI"
+    },
+    {
+      "repo": "asale-ai/anything-to-skill",
+      "stars": 11,
+      "form": "CLI/Skill",
+      "category": "元能力",
+      "intents": ["文档转 Skill", "PDF 转 Skill", "书籍转 Skill"],
+      "summary": "PDF / EPUB / DOCX / 幻灯片 → Agent Skill"
+    },
+    {
+      "repo": "leileqiTHU/reverse-cli-anything",
+      "stars": 8,
+      "form": "Skill",
+      "category": "逆向",
+      "intents": ["桌面软件逆向 CLI", "闭源软件 CLI 化", "CapCut Axure CLI"],
+      "summary": "把闭源桌面软件逆向为 Agent 可用 CLI（已验证 CapCut、Axure）"
+    },
+    {
+      "repo": "sshah03/resurrect-anything",
+      "stars": 8,
+      "form": "Skill",
+      "category": "其他",
+      "intents": ["复原失传产品", "恢复 Flash 游戏", "数字考古"],
+      "summary": "从残存线索中复原消失的 Flash 游戏、站点与产品"
+    }
+  ]
+}
