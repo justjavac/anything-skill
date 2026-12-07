@@ -12,7 +12,6 @@ homepage: https://github.com/justjavac/anything-skill
 This is a **meta-skill** with one job: route a request of the form "do X with anything" to the right `xxx-anything` skill, install it, and hand over the work.
 
 - Catalog: `catalog.json` (62 repositories with `intents`, stars, form, category, and a short summary)
-- Human-readable list: `README.md` (English default; translations in `docs/README.<lang>.md`)
 - This skill does **not** replace the routed skill and does not perform reverse engineering, downloading, or other concrete tasks itself.
 
 ## When to use it
