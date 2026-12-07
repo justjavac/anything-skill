@@ -12,6 +12,27 @@
 
 </div>
 
+<details>
+<summary>📊 アーキテクチャ・図・インストール方法（クリックで展開）</summary>
+
+<p align="center">
+  <img src="../assets/banner.ja.svg" alt="anything-skill architecture" width="900" />
+</p>
+
+この図は、要求が `catalog.json` を通じて適切なスキルに照合され、インストール・引き渡しされる流れを示します。
+
+1 行のコマンドでインストール、または Agent に依頼してください：
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+</details>
+
 ## 📚 スキル一覧
 
 55 個の Agent Skill、スキルパック、CLI + Skill、MCP ツール、スキルジェネレーターを収録。GitHub star 数順、スナップショットは 2026-12-07。
