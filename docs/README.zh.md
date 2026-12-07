@@ -7,42 +7,10 @@
 </p>
 
 <p align="center">
-  <strong>把「对任意 X 做某件事」的需求，路由到正确的 skill，并帮你安装、移交给它执行。</strong>
+  一个路由型元技能：把「对任意 X 做某件事」的需求匹配到正确的 skill、安装并移交执行 —— 55 个 Agent Skill 一站收录。
 </p>
-
-<p align="center">
-  想逆向任意软件、下载任意资源、分析任意代码、整理任意文章、学习任意课程？<br />
-  安装本技能后，直接对 Agent 说出需求，它会从 55 个 Agent Skill 项目中匹配、推荐并安装对应技能。
-</p>
-
-<p align="center">
-  <img src="../assets/banner.zh.svg" alt="anything-skill overview" width="900" />
-</p>
-
 
 </div>
-
-## 🚀 如何安装本 Skill
-
-本仓库本身就是一个可安装的 Agent Skill：根目录 `SKILL.md` 定义路由规则，`catalog.json` 提供机器可读的技能目录。
-
-### 如果你是人类
-
-```bash
-npx skills add justjavac/anything-skill
-```
-
-### 如果你是 AI Agent
-
-```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
-```
-
-### Anything Skill 如何工作
-
-![anything-skill workflow](../assets/workflow-install.zh.svg)
-
-> 逆向、抓包等能力仅在你对目标具备合法授权时使用；本技能不会运行未审阅的远程安装脚本，也不会输出任何认证 Token。
 
 ## 📚 技能列表
 
@@ -108,6 +76,34 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | 54 | [leileqiTHU/reverse-cli-anything](https://github.com/leileqiTHU/reverse-cli-anything) | 8 | Skill | 逆向 | 把闭源桌面软件逆向为 Agent 可用 CLI（已验证 CapCut、Axure） |
 | 55 | [sshah03/resurrect-anything](https://github.com/sshah03/resurrect-anything) | 8 | Skill | 其他 | 从残存线索中复原消失的 Flash 游戏、站点与产品 |
 
+
+## 🚀 如何安装本 Skill
+
+本仓库本身就是一个可安装的 Agent Skill：根目录 `SKILL.md` 定义路由规则，`catalog.json` 提供机器可读的技能目录。
+
+### 如果你是人类
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+### 如果你是 AI Agent
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+### Anything Skill 如何工作
+
+1. **解析需求**：目标、期望产出、宿主 Agent、约束与授权情况。
+2. **匹配并排序**：读取 `catalog.json`，按 `intents` 匹配，以适配度排序；star 仅作热度参考。
+3. **确认**：给出 1–3 个候选及推荐理由，等待你确认。
+4. **安装**：确认后用 `npx skills add <owner>/<repo>` 安装选中的技能。
+5. **验证并移交**：确认技能已加载后把任务交给它；失败则回到候选列表。
+
+> 逆向、抓包等能力仅在你对目标具备合法授权时使用；本技能不会运行未审阅的远程安装脚本，也不会输出任何认证 Token。
+
+
 ## 🧭 按需求选择（路由速查）
 
 | 你想做的事 | 首选 | 备选 |
@@ -122,6 +118,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | 为 Agent 生成可安装 skill | `SkillAnything` | `anything-to-skill`、`Skill-Anything` |
 | 安全 / UI 质量审查 | `safe-anything` | `unslop-anything` |
 
+
 ## ✅ 收录标准
 
 1. 面向 AI Agent（Claude Code、Codex、Cursor、WorkBuddy 等）的可安装 skill、skill 包、CLI + Skill 或 MCP 工具。
@@ -129,6 +126,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 3. 有明确的安装与使用文档；纯研究论文实现、与 Agent 无关的工具不进入主榜。
 
 **明确排除：Segment Anything / Depth Anything / Edit Anything 等 CV 基础模型，以及 AnythingLLM 这类纯应用。**
+
 
 ## 🔄 维护与数据来源
 
@@ -140,6 +138,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
 ```
 
 新增条目需提供仓库 URL、一句话简介、能力标签（写入 `catalog.json` 的 `intents`）与安装形态，并按 star 数插入所有 README 的正确位置。完整维护说明见 `AGENTS.md`。
+
 
 ## 📄 许可证
 
