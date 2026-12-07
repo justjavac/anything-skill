@@ -7,42 +7,10 @@
 </p>
 
 <p align="center">
-  <strong>Route any "do X with anything" request to the right skill, install it, and hand the task over.</strong>
+  A router meta-skill that matches any "do X with anything" request to the right skill, installs it, and hands the task over — 55 Agent Skills in one list.
 </p>
-
-<p align="center">
-  Want to reverse engineer any app, download any resource, analyze any code, organize any article, or learn any course?<br />
-  Install this skill and tell your agent what you need. It matches, recommends and installs the right skill from 55 Agent Skills.
-</p>
-
-<p align="center">
-  <img src="assets/banner.svg" alt="anything-skill overview" width="900" />
-</p>
-
 
 </div>
-
-## 🚀 How to install this skill
-
-This repository is itself an installable Agent Skill: the root `SKILL.md` defines routing rules and `catalog.json` is the machine-readable catalog.
-
-### If you are human
-
-```bash
-npx skills add justjavac/anything-skill
-```
-
-### If you are an AI Agent
-
-```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
-```
-
-### How the Anything Skill works
-
-![anything-skill workflow](assets/workflow-install.svg)
-
-> Reverse engineering and packet capture require legal authorization. This skill never runs unreviewed remote install scripts and never prints credentials.
 
 ## 📚 Skill list
 
@@ -108,6 +76,34 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | 54 | [leileqiTHU/reverse-cli-anything](https://github.com/leileqiTHU/reverse-cli-anything) | 8 | Skill | Reverse | Reverse engineer closed-source desktop software into agent-ready CLIs; verified on CapCut and Axure |
 | 55 | [sshah03/resurrect-anything](https://github.com/sshah03/resurrect-anything) | 8 | Skill | Other | Bring back lost Flash games, dead sites and discontinued products from surviving traces |
 
+
+## 🚀 How to install this skill
+
+This repository is itself an installable Agent Skill: the root `SKILL.md` defines routing rules and `catalog.json` is the machine-readable catalog.
+
+### If you are human
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+### If you are an AI Agent
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+### How the Anything Skill works
+
+1. **Parse the request** — target, desired output, host agent, constraints, and authorization.
+2. **Match and rank** — read `catalog.json`, match `intents`, and rank by fit; stars are only a heat signal.
+3. **Confirm** — present one to three candidates with reasons, then wait for your confirmation.
+4. **Install** — after confirmation, install the chosen skill with `npx skills add <owner>/<repo>`.
+5. **Verify and hand over** — confirm the skill is loaded, then hand the task to it. On failure, return to the candidate list.
+
+> Reverse engineering and packet capture require legal authorization. This skill never runs unreviewed remote install scripts and never prints credentials.
+
+
 ## 🧭 Quick routing
 
 | What you want to do | First choice | Alternatives |
@@ -122,6 +118,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | Generate an installable Agent Skill | `SkillAnything` | `anything-to-skill`, `Skill-Anything` |
 | Security / UI quality review | `safe-anything` | `unslop-anything` |
 
+
 ## ✅ Inclusion criteria
 
 1. Installable Agent Skill, skill pack, CLI + Skill or MCP tool for coding agents (Claude Code, Codex, Cursor, WorkBuddy, etc.).
@@ -129,6 +126,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 3. Has clear installation and usage docs; paper implementations and non-agent tools are excluded.
 
 **Explicitly excluded:** similarly named CV models (Segment Anything, Depth Anything, Edit Anything) and non-agent apps such as AnythingLLM.
+
 
 ## 🔄 Maintenance and data source
 
@@ -140,6 +138,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
 ```
 
 To add an entry, provide a repository URL, a one-line summary, capability tags (in `catalog.json` `intents`) and the install form, then insert it at the correct star position in every README. See `AGENTS.md` for the full maintenance guide.
+
 
 ## 📄 License
 
