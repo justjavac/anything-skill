@@ -12,6 +12,27 @@
 
 </div>
 
+<details>
+<summary>📊 Architecture, diagram and installation (click to expand)</summary>
+
+<p align="center">
+  <img src="assets/banner.svg" alt="anything-skill architecture" width="900" />
+</p>
+
+This diagram shows how a request is routed through `catalog.json` to a matched skill, installed, and handed over.
+
+Install with one command, or ask your agent to install it:
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+</details>
+
 ## 📚 Skill list
 
 55 Agent Skills, skill packs, CLI + Skill tools, MCP tools and skill generators. Sorted by GitHub stars; snapshot 2026-12-07.
