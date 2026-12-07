@@ -116,6 +116,18 @@ Use language-specific output names (for example `assets/banner.ja.svg`) and upda
 - The table row count, repository names, and star numbers must match `catalog.json` exactly.
 - The hero `<img src>` must point to that language's banner SVG version.
 
+### 3.5 Keeping `SKILL.md` installable
+
+`skills` and other installers parse the YAML frontmatter before registering a skill. An unquoted scalar containing `: ` (colon followed by a space) is read as a nested mapping and causes `SKILLS_SKILL_SKIPPED`. Quote every frontmatter value that contains a colon, and prefer a semicolon over `:` inside prose.
+
+Verify after every frontmatter edit:
+
+```bash
+npx --yes skills add https://github.com/justjavac/anything-skill.git -l
+```
+
+Expected output includes `Found 1 skill` and the complete `anything-skill` description. Run it from a scratch directory so nothing is installed into this repository.
+
 ## 4. Repository conventions
 
 - Language of code/comments: English. Language of `catalog.json` summaries: Chinese (source of truth for translation).
