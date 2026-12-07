@@ -6,7 +6,7 @@ This file is the operating manual for AI agents working in this repository. Read
 
 `anything-skill` is both:
 
-1. An **awesome list** of 55 agent skills in the `xxx-anything` ecosystem — installable Agent Skills, skill packs, CLI + Skill tools, MCP tools, and skill generators for coding agents (Claude Code, Codex, Cursor, WorkBuddy, and others).
+1. An **awesome list** of 62 agent skills in the `xxx-anything` ecosystem — installable Agent Skills, skill packs, CLI + Skill tools, MCP tools, and skill generators for coding agents (Claude Code, Codex, Cursor, WorkBuddy, and others).
 2. A **router meta-skill** in its own right. Once installed, it does not perform concrete tasks itself; it matches a user's request to the right `xxx-anything` skill, recommends candidates, installs the chosen skill after confirmation, and hands the task over.
 
 The repository root contains:
@@ -17,12 +17,12 @@ The repository root contains:
 | `docs/README.<lang>.md` | Translations (`zh`, `ja`, `ko`, `es`, `fr`, `de`) |
 | `SKILL.md` | The router skill definition (English) |
 | `AGENTS.md` | This guide |
-| `catalog.json` | Machine-readable catalog: 55 entries with `repo`, `stars`, `form`, `category`, `intents`, `summary` |
+| `catalog.json` | Machine-readable catalog: 62 entries with `repo`, `stars`, `form`, `category`, `intents`, `summary` |
 | `LICENSE` | MIT License, © 2026 justjavac |
 | `assets/banner.svg` | Architecture-style hero diagram (seven languages) |
 | `.archify/` | Archify working folders and receipts; ignored by Git |
 
-The READMEs put the 55-row skill list immediately after the hero so visitors see the catalog first. Between the hero and the list there is a collapsed `<details>` block holding the architecture diagram, a short explanation, and both install methods (`npx skills add` and the agent prompt). A fuller install section with the five-step routing flow stays after the list. There is no workflow diagram.
+The READMEs put the 62-row skill list immediately after the hero so visitors see the catalog first. Between the hero and the list there is a collapsed `<details>` block holding the architecture diagram, a short explanation, and both install methods (`npx skills add` and the agent prompt). A fuller install section with the five-step routing flow stays after the list. There is no workflow diagram.
 
 The list deliberately excludes similarly named computer-vision models (Segment Anything, Depth Anything, Edit Anything) and non-agent applications (AnythingLLM). They are not Agent Skills.
 
