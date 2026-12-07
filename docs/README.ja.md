@@ -7,42 +7,10 @@
 </p>
 
 <p align="center">
-  <strong>「何かに対して X する」という要求を正しい skill へルーティングし、インストールして実行を引き渡します。</strong>
+  「何かに対して X する」という要求を適切なスキルへ照合・インストール・引き渡すルーターメタスキル —— 55 個の Agent Skill を収録。
 </p>
-
-<p align="center">
-  任意のアプリをリバース、任意のリソースをダウンロード、任意のコードを分析、任意の記事を整理、任意のコースを学習したいですか？<br />
-  このスキルをインストールして Agent に要件を伝えるだけで、55 個の Agent Skill から最適なものを選び、推薦・インストールします。
-</p>
-
-<p align="center">
-  <img src="../assets/banner.ja.svg" alt="anything-skill overview" width="900" />
-</p>
-
 
 </div>
-
-## 🚀 このスキルのインストール方法
-
-このリポジトリ自体がインストール可能な Agent Skill です。ルートの `SKILL.md` がルーティング規則を定義し、`catalog.json` が機械可読カタログです。
-
-### 人間の場合
-
-```bash
-npx skills add justjavac/anything-skill
-```
-
-### AI Agent の場合
-
-```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
-```
-
-### Anything Skill の動作
-
-![anything-skill workflow](../assets/workflow-install.ja.svg)
-
-> リバースエンジニアリングやパケットキャプチャは法的な許可が必要です。未レビューのリモートインストールスクリプトは実行せず、認証情報を出力しません。
 
 ## 📚 スキル一覧
 
@@ -108,6 +76,34 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | 54 | [leileqiTHU/reverse-cli-anything](https://github.com/leileqiTHU/reverse-cli-anything) | 8 | Skill | リバース | Reverse engineer closed-source desktop software into agent-ready CLIs; verified on CapCut and Axure |
 | 55 | [sshah03/resurrect-anything](https://github.com/sshah03/resurrect-anything) | 8 | Skill | その他 | Bring back lost Flash games, dead sites and discontinued products from surviving traces |
 
+
+## 🚀 このスキルのインストール方法
+
+このリポジトリ自体がインストール可能な Agent Skill です。ルートの `SKILL.md` がルーティング規則を定義し、`catalog.json` が機械可読カタログです。
+
+### 人間の場合
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+### AI Agent の場合
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+### Anything Skill の動作
+
+1. **要求を解析**：対象、期待する出力、ホスト Agent、制約、認可を確認します。
+2. **照合と並べ替え**：`catalog.json` を読み、`intents` で照合し、適合度で並べ替えます。star は参考値のみです。
+3. **確認**：理由付きで 1〜3 件の候補を提示し、確認を待ちます。
+4. **インストール**：確認後、`npx skills add <owner>/<repo>` で選択したスキルをインストールします。
+5. **検証と引き渡し**：スキルが読み込まれたことを確認してタスクを引き渡します。失敗時は候補に戻ります。
+
+> リバースエンジニアリングやパケットキャプチャは法的な許可が必要です。未レビューのリモートインストールスクリプトは実行せず、認証情報を出力しません。
+
+
 ## 🧭 用途別クイックルーティング
 
 | やりたいこと | 第一候補 | 代替候補 |
@@ -122,6 +118,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | Agent Skill を生成 | `SkillAnything` | `anything-to-skill`、`Skill-Anything` |
 | セキュリティ / UI 品質レビュー | `safe-anything` | `unslop-anything` |
 
+
 ## ✅ 収録基準
 
 1. コーディング Agent（Claude Code、Codex、Cursor、WorkBuddy など）向けのインストール可能な skill、スキルパック、CLI + Skill、MCP ツール。
@@ -129,6 +126,12 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 3. インストールと使用方法が明記されていること。論文実装や Agent と無関係なツールは対象外。
 
 **明示的に除外：同名の CV モデル（Segment Anything、Depth Anything、Edit Anything）と AnythingLLM などの汎用アプリ。**
+
+
+## 📄 ライセンス
+
+[MIT](../LICENSE) © 2026 justjavac
+
 
 ## 🔄 保守とデータ出典
 
@@ -140,7 +143,3 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
 ```
 
 追加時はリポジトリ URL、一行概要、能力タグ（`catalog.json` の `intents`）、形態を提供し、すべての README に star 順で挿入してください。詳細は `AGENTS.md`。
-
-## 📄 ライセンス
-
-[MIT](../LICENSE) © 2026 justjavac
