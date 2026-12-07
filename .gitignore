@@ -1,7 +1,121 @@
-# Archify working data: receipts, candidate HTML, browser evidence, exports
+# ============================================================
+# 1. Highest frequency: dependencies, build output, caches
+# ============================================================
+
+# Node.js dependencies and module trees
+node_modules/
+jspm_packages/
+web_modules/
+.pnp.*
+
+# Package manager caches and state
+.npm/
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnpm-store/
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.grunt/
+.lock-wscript/
+
+# Framework and tool caches
+.turbo/
+.parcel-cache/
+.cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+.sass-cache/
+.nyc_output/
+coverage/
+
+# Logs
+logs/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Temporary and partial files
+tmp/
+temp/
+.tmp/
+*.tmp
+*.temp
+*.part
+*.partial
+*.crdownload
+~$*
+*.~lock.*
+*.sw?
+
+# ============================================================
+# 2. High frequency: language ecosystems
+# ============================================================
+
+# Python bytecode, caches, and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Python environments and packaging
+.Python
+venv/
+.venv/
+env/
+.venv*/
+.python-version
+poetry.toml
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Rust / Go / JVM / .NET artifacts
+target/
+*.rs.bk
+*.exe
+*.test
+*.out
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+obj/
+.vs/
+TestResults/
+
+# ============================================================
+# 3. Medium frequency: project tooling and AI agents
+# ============================================================
+
+# Archify working data for this project
 .archify/*
 
-# WorkBuddy local workspace state and memory
+# WorkBuddy local workspace state for this project
 .workbuddy-ai/
 
 # AI agent / coding assistant local state
@@ -40,90 +154,30 @@ agent_workspace/
 *.asc
 *.gpg
 
-# Logs
-logs/
-*.log
-*.log.*
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# Other tool caches
+.terraform/
+.serverless/
+.vercel/
+.netlify/
+.fusebox/
+.dynamodb/
+.angular/
+.cache-loader/
+storybook-static/
 
-# Node.js / JavaScript / TypeScript
-node_modules/
-.npm/
-.yarn/
-.yarn/cache/
-.yarn/unplugged/
-.yarn/build-state.yml
-.yarn/install-state.gz
-.pnp.*
-.pnpm-store/
-dist/
-build/
-out/
-.next/
-.nuxt/
-.output/
-.svelte-kit/
-.turbo/
-.parcel-cache/
-.cache/
-.eslintcache
-.stylelintcache
-*.tsbuildinfo
-.sass-cache/
-coverage/
-.nyc_output/
-.grunt/
-.lock-wscript/
-web_modules/
-jspm_packages/
-
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-.Python
-venv/
-.venv/
-env/
-.venv*/
-pip-wheel-metadata/
-*.egg-info/
-.eggs/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.hypothesis/
-.tox/
-.nox/
-.coverage
-.coverage.*
-coverage.xml
-htmlcov/
-.python-version
-poetry.toml
-
-# Rust / Go / JVM / .NET build artifacts
-target/
-*.rs.bk
-*.exe
-*.test
-*.out
-.gradle/
-*.class
-*.jar
-*.war
-*.ear
-obj/
-.vs/
-TestResults/
+# ============================================================
+# 4. Low frequency: editors and operating systems
+# ============================================================
 
 # Editors and IDEs
 .vscode/
 .idea/
+*.iml
+*.ipr
+*.iws
+*.code-workspace
+*.sublime-workspace
+.history/
 *.swp
 *.swo
 *.swn
@@ -131,12 +185,6 @@ TestResults/
 *.bak
 *.orig
 *.rej
-*.code-workspace
-.history/
-*.sublime-workspace
-*.iml
-*.ipr
-*.iws
 
 # Operating system files
 .DS_Store
@@ -150,27 +198,3 @@ Thumbs.db:encryptable
 ehthumbs.db
 Desktop.ini
 *.lnk
-
-# Temporary and partial files
-tmp/
-temp/
-.tmp/
-*.tmp
-*.temp
-*.part
-*.partial
-*.crdownload
-~$*
-*.~lock.*
-*.sw?
-
-# Other common tool caches
-.terraform/
-.serverless/
-.vercel/
-.netlify/
-.fusebox/
-.dynamodb/
-.angular/
-.cache-loader/
-storybook-static/
