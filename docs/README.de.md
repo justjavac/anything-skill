@@ -41,8 +41,6 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ![anything-skill workflow](../assets/workflow-install.de.svg)
 
-<sub>Workflow nach der Installation, erzeugt mit [Archify](https://github.com/tt-a1i/archify).</sub>
-
 > Reverse Engineering und Packet Capture erfordern eine rechtliche Berechtigung. Dieses Skill führt keine ungeprüften Remote-Installationsskripte aus und gibt keine Zugangsdaten aus.
 
 ## 📚 Skill-Liste
