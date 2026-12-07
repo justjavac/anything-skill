@@ -41,9 +41,9 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ![anything-skill workflow](../assets/workflow-install.ja.svg)
 
-<sub>[Archify](https://github.com/tt-a1i/archify) で生成したエコシステム全体図。</sub>
+<sub>インストール後のワークフロー図，[Archify](https://github.com/tt-a1i/archify) で生成。</sub>
 
-> リバースエンジニアリングやパケットキャプチャは法的授权が必要です。未レビューのリモートインストールスクリプトは実行せず、認証情報を出力しません。
+> リバースエンジニアリングやパケットキャプチャは法的な許可が必要です。未レビューのリモートインストールスクリプトは実行せず、認証情報を出力しません。
 
 ## 📚 スキル一覧
 
@@ -61,7 +61,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | 6 | [htdt/godogen](https://github.com/htdt/godogen) | 7,568 | Skill | クリエイティブ | Skills for Claude Code and Codex to build games with a game engine |
 | 7 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 6,826 | Skill/CLI | リバース | Rewrite only the slow 5 percent: profile, port hot functions, verify equivalence |
 | 8 | [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) | 6,646 | Skill | コンテンツ | WeChat articles, web pages, YouTube and PDFs to podcasts, slides, mind maps and quizzes |
-| 9 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 5,996 | Skill/引擎 | クリエイティブ | Render Anything Engine: describe videos, motion graphics, 3D and games in natural language |
+| 9 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 5,996 | Skill/エンジン | クリエイティブ | Render Anything Engine: describe videos, motion graphics, 3D and games in natural language |
 | 10 | [aicodeking/leanrea](https://github.com/aicodeking/leanrea) | 5,396 | Skill | リバース | An 8 KB lightweight REA alternative: plain CLI, no MCP, faster and cheaper |
 | 11 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | 4,289 | CLI/Skill | 連携 | Turn any website into an API an agent can call, self-healing when the site changes |
 | 12 | [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | 3,965 | CLI/MCP | 連携 | Browser capture, MITM proxy, fingerprint spoofing, AI analysis and an MCP server |
@@ -70,29 +70,29 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | 15 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 3,198 | Skill | 品質 | Find and fix AI-looking UI and UX in web and mobile apps |
 | 16 | [cranebeaker/coop-anything](https://github.com/cranebeaker/coop-anything) | 2,281 | MCP/Skill | クリエイティブ | Let an agent reverse engineer a single-player game and turn it into co-op or splitscreen |
 | 17 | [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5) | 2,271 | Skill | コンテンツ | Explain any topic to kids, managers, engineers or parents in the right vocabulary |
-| 18 | [NabilRFG12/Reverse-Engineer-anything](https://github.com/NabilRFG12/Reverse-Engineer-anything) | 1,411 | 工具/Skill | リバース | Agent-driven reverse engineering from app behavior down to native binaries |
-| 19 | [nexu-io/motion-anything](https://github.com/nexu-io/motion-anything) | 1,157 | 引擎/Skill | クリエイティブ | Conversational motion engine: describe the feeling and get animation |
-| 20 | [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | 1,153 | 索引 | インデックス | Bilingual, verified collection of AI reverse-engineering cases |
-| 21 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 1,043 | MCP/插件 | 品質 | Security review for code and agents: 110 rules, 9 languages, MCP and GitHub Action |
+| 18 | [NabilRFG12/Reverse-Engineer-anything](https://github.com/NabilRFG12/Reverse-Engineer-anything) | 1,411 | ツール/Skill | リバース | Agent-driven reverse engineering from app behavior down to native binaries |
+| 19 | [nexu-io/motion-anything](https://github.com/nexu-io/motion-anything) | 1,157 | エンジン/Skill | クリエイティブ | Conversational motion engine: describe the feeling and get animation |
+| 20 | [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | 1,153 | インデックス | インデックス | Bilingual, verified collection of AI reverse-engineering cases |
+| 21 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 1,043 | MCP/プラグイン | 品質 | Security review for code and agents: 110 rules, 9 languages, MCP and GitHub Action |
 | 22 | [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) | 858 | MCP | 連携 | Enterprise agent harness and MCP gateway with 600+ connectors and governance |
-| 23 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 829 | 工具 | クリエイティブ | Play games to learn anything |
+| 23 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 829 | ツール | クリエイティブ | Play games to learn anything |
 | 24 | [ChenChenyaqi/learn-anything](https://github.com/ChenChenyaqi/learn-anything) | 586 | Skill | コンテンツ | Recursive learning system with Socratic deep dives and TDD-style exercises |
 | 25 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | 575 | Skill/CLI | リバース | Delete dead code, dependencies and assets, keeping each cut only if tests still pass |
 | 26 | [gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt) | 566 | Skill | クリエイティブ | Turn one image into a 3D sculpt with Blender replay and timelapse |
-| 27 | [Fanqi89/dsh-craft-anything](https://github.com/Fanqi89/dsh-craft-anything) | 525 | 插件 | リバース | MCP bridge that connects craft-anything to DeepSeek Harness |
+| 27 | [Fanqi89/dsh-craft-anything](https://github.com/Fanqi89/dsh-craft-anything) | 525 | プラグイン | リバース | MCP bridge that connects craft-anything to DeepSeek Harness |
 | 28 | [QuZhan51496/paper2anything](https://github.com/QuZhan51496/paper2anything) | 519 | Skill | コンテンツ | Turn a paper PDF into slides, posters, a webpage, a Xiaohongshu post or a WeChat article |
 | 29 | [AgentSkillOS/SkillAnything](https://github.com/AgentSkillOS/SkillAnything) | 486 | CLI/Skill | メタ | Auto-generate production-ready Agent Skills for any software |
-| 30 | [maluramichael/awesome-reverse-engineer-anything](https://github.com/maluramichael/awesome-reverse-engineer-anything) | 485 | 索引 | インデックス | Trending reverse-engineering projects with daily star trends |
+| 30 | [maluramichael/awesome-reverse-engineer-anything](https://github.com/maluramichael/awesome-reverse-engineer-anything) | 485 | インデックス | インデックス | Trending reverse-engineering projects with daily star trends |
 | 31 | [SYuan03/Skill-Anything](https://github.com/SYuan03/Skill-Anything) | 361 | Skill | コンテンツ | Any source to an interactive learning pack with quizzes and spaced repetition |
-| 32 | [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) | 350 | Skill/应用 | コンテンツ | Open-source AI tutor with Socratic adaptive lessons and a self-hosted web app |
+| 32 | [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) | 350 | Skill/アプリ | コンテンツ | Open-source AI tutor with Socratic adaptive lessons and a self-hosted web app |
 | 33 | [cmu-l3/gym-anything](https://github.com/cmu-l3/gym-anything) | 311 | CLI | メタ | Turn any software into an agent training environment |
 | 34 | [nengong/download-anything](https://github.com/nengong/download-anything) | 283 | CLI/Skill | 連携 | All-in-one download and archive CLI and Skill for agents: video, docs, cloud drives, music, papers, books |
-| 35 | [ItamarZand88/CLI-Anything-WEB](https://github.com/ItamarZand88/CLI-Anything-WEB) | 258 | 插件 | メタ | Claude Code plugin that generates production-grade Python CLIs for any web app |
+| 35 | [ItamarZand88/CLI-Anything-WEB](https://github.com/ItamarZand88/CLI-Anything-WEB) | 258 | プラグイン | メタ | Claude Code plugin that generates production-grade Python CLIs for any web app |
 | 36 | [read2017/learn-anything-with-AI](https://github.com/read2017/learn-anything-with-AI) | 209 | Skill | コンテンツ | Reusable skill for mastering any subject through projects and authoritative sources |
 | 37 | [Speedrunlab/reverse-engineer-anything-self-learning-loop](https://github.com/Speedrunlab/reverse-engineer-anything-self-learning-loop) | 159 | Skill | リバース | Analyze, reimplement, compare and fix gaps in an authorized reverse-engineering loop |
 | 38 | [PiaoyangGuohai1/cli-anything-zotero](https://github.com/PiaoyangGuohai1/cli-anything-zotero) | 143 | CLI/MCP | 連携 | 70+ CLI commands that let AI manage a Zotero library |
 | 39 | [AetherLabsAI/GameAnything](https://github.com/AetherLabsAI/GameAnything) | 141 | Skill | クリエイティブ | Turn photos, videos or novels into playable game worlds |
-| 40 | [giveen/decomp.anything](https://github.com/giveen/decomp.anything) | 118 | 工具 | リバース | decomp.wtf fork with Windows PE matching, MinGW/clang-cl toolchains and an optional REA MCP bridge |
+| 40 | [giveen/decomp.anything](https://github.com/giveen/decomp.anything) | 118 | ツール | リバース | decomp.wtf fork with Windows PE matching, MinGW/clang-cl toolchains and an optional REA MCP bridge |
 | 41 | [paveldevyatov/refund-anything-ai-prompt](https://github.com/paveldevyatov/refund-anything-ai-prompt) | 106 | Prompt/Skill | その他 | Agent skill for polite refund negotiation with escalation paths |
 | 42 | [boracomet/go-anything](https://github.com/boracomet/go-anything) | 101 | Skill/CLI | リバース | Incrementally rewrite an app in Go with behavior checks |
 | 43 | [smartworldarafath/REA_Skill](https://github.com/smartworldarafath/REA_Skill) | 80 | Skill | リバース | 21 REA agent skills plus 500 prompts for Claude Code, Codex and Cursor |
@@ -100,7 +100,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | 45 | [gabrielekarra/mcp-anything](https://github.com/gabrielekarra/mcp-anything) | 70 | CLI/MCP | 連携 | Grade any MCP server for agent-friendliness or build one from OpenAPI |
 | 46 | [Artesiana/bridge-anything](https://github.com/Artesiana/bridge-anything) | 63 | Skill | 連携 | Build a REST, MCP or CLI bridge for software without an API |
 | 47 | [ojspace/md-anything](https://github.com/ojspace/md-anything) | 52 | CLI/MCP | 連携 | Local-first CLI and MCP server turning any file into AI-ready Markdown and JSON |
-| 48 | [valorisa/Reverse-Engineer-Anything](https://github.com/valorisa/Reverse-Engineer-Anything) | 51 | 教程 | インデックス | Unofficial French teaching guide to REA with a coding agent |
+| 48 | [valorisa/Reverse-Engineer-Anything](https://github.com/valorisa/Reverse-Engineer-Anything) | 51 | チュートリアル | インデックス | Unofficial French teaching guide to REA with a coding agent |
 | 49 | [ttttccxxui/AnythingButLaw](https://github.com/ttttccxxui/AnythingButLaw) | 47 | Skill | その他 | Nine non-legal analytical frameworks for lawyers |
 | 50 | [vesperchinn/learn-anything-skill](https://github.com/vesperchinn/learn-anything-skill) | 28 | Skill | コンテンツ | Multilingual agent skill pack that acts as a guided learning coach |
 | 51 | [Nar101/learn-anything](https://github.com/Nar101/learn-anything) | 22 | Skill | コンテンツ | Adaptive learning skill with practice and mastery checks |
