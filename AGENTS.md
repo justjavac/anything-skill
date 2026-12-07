@@ -15,9 +15,10 @@ The repository root contains:
 |---|---|
 | `README.md` | Default English awesome list, sorted by GitHub stars |
 | `docs/README.<lang>.md` | Translations (`zh`, `ja`, `ko`, `es`, `fr`, `de`) |
-| `SKILL.md` | The router skill definition (English) |
+| `skills/anything-skill/` | Self-contained installable skill: definition, catalog, and a copy of `LICENSE` |
+| `skills/anything-skill/SKILL.md` | The router skill definition (English) |
 | `AGENTS.md` | This guide |
-| `catalog.json` | Machine-readable catalog: 62 entries with `repo`, `stars`, `form`, `category`, `intents`, `summary` |
+| `skills/anything-skill/catalog.json` | Machine-readable catalog: 62 entries with `repo`, `stars`, `form`, `category`, `intents`, `summary` |
 | `LICENSE` | MIT License, © 2026 justjavac |
 | `assets/banner.svg` | Architecture-style hero diagram (seven languages) |
 | `.archify/` | Archify working folders and receipts; ignored by Git |
@@ -29,7 +30,7 @@ The list deliberately excludes similarly named computer-vision models (Segment A
 ## 2. How the router works
 
 1. Parse the user's request: target, desired output, host agent, constraints, and whether reverse engineering is authorized.
-2. Read `catalog.json` and match against `intents`, then `summary` / `category`.
+2. Read `skills/anything-skill/catalog.json` and match against `intents`, then `summary` / `category`.
 3. Rank candidates: fit first, stars only as a lightweight popularity signal (weight ≤ 0.5).
 4. Present one to three candidates with reasons. Do not install without confirmation unless the user explicitly asked you to install.
 5. Install via `npx skills add <owner>/<repo>` or the host's skill installer. Never run unreviewed remote install scripts; never print credentials.
@@ -46,7 +47,7 @@ The list deliberately excludes similarly named computer-vision models (Segment A
    gh api repos/<owner>/<repo> --jq '{full_name,description,stargazers_count,language,html_url}'
    ```
 
-3. **Add one entry to `catalog.json`** with these fields:
+3. **Add one entry to `skills/anything-skill/catalog.json`** with these fields:
 
    ```json
    {
@@ -59,10 +60,10 @@ The list deliberately excludes similarly named computer-vision models (Segment A
    }
    ```
 
-   Existing entries use Chinese category and form labels in `catalog.json`; preserve that convention when adding real data. Localized labels in the READMEs are generated from those values. `intents` are the router's primary lookup keys. Include both Chinese and English/common command phrases. Keep the array ordered by importance. Keep `entries` sorted by `stars` descending.
+   Existing entries use Chinese category and form labels in `skills/anything-skill/catalog.json`; preserve that convention when adding real data. Localized labels in the READMEs are generated from those values. `intents` are the router's primary lookup keys. Include both Chinese and English/common command phrases. Keep the array ordered by importance. Keep `entries` sorted by `stars` descending.
 
 4. **Add a row to the table in every README** (`README.md` plus all `docs/README.<lang>.md`), inserted at the correct star position, with the translated one-line summary for that language. The row count must stay identical across all seven files.
-5. **Update the quick-routing table** in `SKILL.md` and in each README if the new skill changes the recommended first choice for a capability.
+5. **Update the quick-routing table** in `skills/anything-skill/SKILL.md` and in each README if the new skill changes the recommended first choice for a capability.
 6. **Refresh the diagrams only when categories or the routing flow change**, not for a single new entry. See 3.3.
 7. **Verify** before committing:
 
@@ -71,7 +72,7 @@ The list deliberately excludes similarly named computer-vision models (Segment A
    python - <<'PY'
    import json, re, pathlib
    root = pathlib.Path('.')
-   data = json.loads((root / 'catalog.json').read_text(encoding='utf-8'))
+   data = json.loads((root / 'skills/anything-skill/catalog.json').read_text(encoding='utf-8'))
    entries = data['entries']
    assert all(entries[i]['stars'] >= entries[i+1]['stars'] for i in range(len(entries)-1))
    for readme in sorted(root.glob('README*.md')) + sorted((root / 'docs').glob('README*.md')):
@@ -92,7 +93,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
   --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
 ```
 
-Update the snapshot date in all seven READMEs and in `catalog.json` whenever you refresh. Keep the table order consistent with the new numbers.
+Update the snapshot date in all seven READMEs and in `skills/anything-skill/catalog.json` whenever you refresh. Keep the table order consistent with the new numbers.
 
 ### 3.3 Regenerating the hero SVG
 
@@ -113,10 +114,10 @@ Use language-specific output names (for example `assets/banner.ja.svg`) and upda
 - Keep the same section order as `README.md`: hero, collapsed details block, skill table, install, quick routing, inclusion criteria, data source, License. The skill table must come right after the details block so visitors see the catalog first.
 - The collapsed details block must contain that language's banner SVG, a one-line explanation, and both install methods (`npx skills add justjavac/anything-skill` and the agent prompt).
 - Keep the seven language links at the hero consistent across all files.
-- The table row count, repository names, and star numbers must match `catalog.json` exactly.
+- The table row count, repository names, and star numbers must match `skills/anything-skill/catalog.json` exactly.
 - The hero `<img src>` must point to that language's banner SVG version.
 
-### 3.5 Keeping `SKILL.md` installable
+### 3.5 Keeping `skills/anything-skill/SKILL.md` installable
 
 `skills` and other installers parse the YAML frontmatter before registering a skill. An unquoted scalar containing `: ` (colon followed by a space) is read as a nested mapping and causes `SKILLS_SKILL_SKIPPED`. Quote every frontmatter value that contains a colon, and prefer a semicolon over `:` inside prose.
 
@@ -130,7 +131,7 @@ Expected output includes `Found 1 skill` and the complete `anything-skill` descr
 
 ## 4. Repository conventions
 
-- Language of code/comments: English. Language of `catalog.json` summaries: Chinese (source of truth for translation).
+- Language of code/comments: English. Language of `skills/anything-skill/catalog.json` summaries: Chinese (source of truth for translation).
 - Commit identity is governed by the existing Git `includeIf` configuration and global hooks; do not rewrite it.
 - For GitHub-authenticated operations, this repository uses the `justjavac` account. Run `gh auth switch --hostname github.com --user justjavac` and verify with `gh api user --jq .login` before any remote operation.
 - Never commit credentials, tokens, or `.archify/*` receipts. The `.gitignore` already excludes `.archify/*`.

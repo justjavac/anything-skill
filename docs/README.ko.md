@@ -19,7 +19,7 @@
   <img src="../assets/banner.ko.svg" alt="anything-skill architecture" width="900" />
 </p>
 
-이 다이어그램은 요청이 `catalog.json`을 통해 적합한 스킬로 매칭되어 설치 및 인계되는 흐름을 보여줍니다.
+이 다이어그램은 요청이 `skills/anything-skill/catalog.json`을 통해 적합한 스킬로 매칭되어 설치 및 인계되는 흐름을 보여줍니다.
 
 한 줄 명령으로 설치하거나 Agent에게 요청하세요:
 
@@ -28,7 +28,7 @@ npx skills add justjavac/anything-skill
 ```
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 </details>
@@ -107,7 +107,7 @@ Agent Skill, 스킬 팩, CLI + Skill, MCP 도구, 스킬 생성기를 포함한 
 
 ## 🚀 이 스킬 설치 방법
 
-이 저장소 자체가 설치 가능한 Agent Skill입니다. 루트의 `SKILL.md`가 라우팅 규칙을 정의하고 `catalog.json`이 기계 판독 카탈로그입니다.
+이 저장소 자체가 설치 가능한 Agent Skill입니다. 루트의 `skills/anything-skill/SKILL.md`가 라우팅 규칙을 정의하고 `skills/anything-skill/catalog.json`이 기계 판독 카탈로그입니다.
 
 ### 사용자가-human 경우
 
@@ -118,13 +118,13 @@ npx skills add justjavac/anything-skill
 ### AI Agent인 경우
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 ### Anything Skill 동작 방식
 
 1. **요청 분석**: 대상, 원하는 결과, 호스트 Agent, 제약, 권한을 확인합니다.
-2. **매칭 및 정렬**: `catalog.json`을 읽고 `intents`로 매칭한 뒤 적합도순으로 정렬합니다. star는 참고 신호일 뿐입니다.
+2. **매칭 및 정렬**: `skills/anything-skill/catalog.json`을 읽고 `intents`로 매칭한 뒤 적합도순으로 정렬합니다. star는 참고 신호일 뿐입니다.
 3. **확인**: 이유와 함께 후보 1~3개를 제시하고 확인을 기다립니다.
 4. **설치**: 확인 후 `npx skills add <owner>/<repo>`로 선택한 스킬을 설치합니다.
 5. **검증 및 인계**: 스킬이 로드되었는지 확인한 뒤 작업을 인계합니다. 실패하면 후보로 돌아갑니다.
@@ -165,7 +165,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
   --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
 ```
 
-항목 추가 시 저장소 URL, 한 줄 요약, 능력 태그(`catalog.json`의 `intents`), 형태를 제공하고 모든 README에 star 순으로 삽입하세요. 자세한 내용은 `AGENTS.md`.
+항목 추가 시 저장소 URL, 한 줄 요약, 능력 태그(`skills/anything-skill/catalog.json`의 `intents`), 형태를 제공하고 모든 README에 star 순으로 삽입하세요. 자세한 내용은 `AGENTS.md`.
 
 
 ## 📄 라이선스

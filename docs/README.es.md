@@ -19,7 +19,7 @@
   <img src="../assets/banner.es.svg" alt="anything-skill architecture" width="900" />
 </p>
 
-Este diagrama muestra cómo una petición se enruta mediante `catalog.json` al skill adecuado, se instala y se entrega.
+Este diagrama muestra cómo una petición se enruta mediante `skills/anything-skill/catalog.json` al skill adecuado, se instala y se entrega.
 
 Instala con un comando o pide a tu agente que lo instale:
 
@@ -28,7 +28,7 @@ npx skills add justjavac/anything-skill
 ```
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 </details>
@@ -138,7 +138,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
   --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
 ```
 
-Para añadir una entrada, aporta la URL, un resumen de una línea, etiquetas de capacidad (`intents` en `catalog.json`) y el formato; insértala en orden de estrellas en todos los README. Guía completa en `AGENTS.md`.
+Para añadir una entrada, aporta la URL, un resumen de una línea, etiquetas de capacidad (`intents` en `skills/anything-skill/catalog.json`) y el formato; insértala en orden de estrellas en todos los README. Guía completa en `AGENTS.md`.
 
 
 ## 📄 Licencia
@@ -148,7 +148,7 @@ Para añadir una entrada, aporta la URL, un resumen de una línea, etiquetas de 
 
 ## 🚀 Cómo instalar este skill
 
-Este repositorio es en sí un Agent Skill instalable: `SKILL.md` en la raíz define las reglas de enrutamiento y `catalog.json` es el catálogo legible por máquina.
+Este repositorio es en sí un Agent Skill instalable: `skills/anything-skill/SKILL.md` en la raíz define las reglas de enrutamiento y `skills/anything-skill/catalog.json` es el catálogo legible por máquina.
 
 ### Si eres humano
 
@@ -159,7 +159,7 @@ npx skills add justjavac/anything-skill
 ### Si eres un AI Agent
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 ### Cómo funciona el Anything Skill

@@ -19,7 +19,7 @@
   <img src="../assets/banner.ja.svg" alt="anything-skill architecture" width="900" />
 </p>
 
-この図は、要求が `catalog.json` を通じて適切なスキルに照合され、インストール・引き渡しされる流れを示します。
+この図は、要求が `skills/anything-skill/catalog.json` を通じて適切なスキルに照合され、インストール・引き渡しされる流れを示します。
 
 1 行のコマンドでインストール、または Agent に依頼してください：
 
@@ -28,7 +28,7 @@ npx skills add justjavac/anything-skill
 ```
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 </details>
@@ -107,7 +107,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ## 🚀 このスキルのインストール方法
 
-このリポジトリ自体がインストール可能な Agent Skill です。ルートの `SKILL.md` がルーティング規則を定義し、`catalog.json` が機械可読カタログです。
+このリポジトリ自体がインストール可能な Agent Skill です。ルートの `skills/anything-skill/SKILL.md` がルーティング規則を定義し、`skills/anything-skill/catalog.json` が機械可読カタログです。
 
 ### 人間の場合
 
@@ -118,13 +118,13 @@ npx skills add justjavac/anything-skill
 ### AI Agent の場合
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 ### Anything Skill の動作
 
 1. **要求を解析**：対象、期待する出力、ホスト Agent、制約、認可を確認します。
-2. **照合と並べ替え**：`catalog.json` を読み、`intents` で照合し、適合度で並べ替えます。star は参考値のみです。
+2. **照合と並べ替え**：`skills/anything-skill/catalog.json` を読み、`intents` で照合し、適合度で並べ替えます。star は参考値のみです。
 3. **確認**：理由付きで 1〜3 件の候補を提示し、確認を待ちます。
 4. **インストール**：確認後、`npx skills add <owner>/<repo>` で選択したスキルをインストールします。
 5. **検証と引き渡し**：スキルが読み込まれたことを確認してタスクを引き渡します。失敗時は候補に戻ります。
@@ -170,4 +170,4 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
   --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
 ```
 
-追加時はリポジトリ URL、一行概要、能力タグ（`catalog.json` の `intents`）、形態を提供し、すべての README に star 順で挿入してください。詳細は `AGENTS.md`。
+追加時はリポジトリ URL、一行概要、能力タグ（`skills/anything-skill/catalog.json` の `intents`）、形態を提供し、すべての README に star 順で挿入してください。詳細は `AGENTS.md`。

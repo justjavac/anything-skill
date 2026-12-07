@@ -19,7 +19,7 @@
   <img src="../assets/banner.zh.svg" alt="anything-skill architecture" width="900" />
 </p>
 
-这张图展示了需求如何通过 `catalog.json` 匹配到合适的 skill、安装并移交执行。
+这张图展示了需求如何通过 `skills/anything-skill/catalog.json` 匹配到合适的 skill、安装并移交执行。
 
 一行命令安装，或让 Agent 帮你安装：
 
@@ -28,7 +28,7 @@ npx skills add justjavac/anything-skill
 ```
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 </details>
@@ -107,7 +107,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ## 🚀 如何安装本 Skill
 
-本仓库本身就是一个可安装的 Agent Skill：根目录 `SKILL.md` 定义路由规则，`catalog.json` 提供机器可读的技能目录。
+本仓库本身就是一个可安装的 Agent Skill：根目录 `skills/anything-skill/SKILL.md` 定义路由规则，`skills/anything-skill/catalog.json` 提供机器可读的技能目录。
 
 ### 如果你是人类
 
@@ -118,13 +118,13 @@ npx skills add justjavac/anything-skill
 ### 如果你是 AI Agent
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 ### Anything Skill 如何工作
 
 1. **解析需求**：目标、期望产出、宿主 Agent、约束与授权情况。
-2. **匹配并排序**：读取 `catalog.json`，按 `intents` 匹配，以适配度排序；star 仅作热度参考。
+2. **匹配并排序**：读取 `skills/anything-skill/catalog.json`，按 `intents` 匹配，以适配度排序；star 仅作热度参考。
 3. **确认**：给出 1–3 个候选及推荐理由，等待你确认。
 4. **安装**：确认后用 `npx skills add <owner>/<repo>` 安装选中的技能。
 5. **验证并移交**：确认技能已加载后把任务交给它；失败则回到候选列表。
@@ -165,7 +165,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
   --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
 ```
 
-新增条目需提供仓库 URL、一句话简介、能力标签（写入 `catalog.json` 的 `intents`）与安装形态，并按 star 数插入所有 README 的正确位置。完整维护说明见 `AGENTS.md`。
+新增条目需提供仓库 URL、一句话简介、能力标签（写入 `skills/anything-skill/catalog.json` 的 `intents`）与安装形态，并按 star 数插入所有 README 的正确位置。完整维护说明见 `AGENTS.md`。
 
 
 ## 📄 许可证

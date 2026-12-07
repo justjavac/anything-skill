@@ -19,7 +19,7 @@
   <img src="../assets/banner.de.svg" alt="anything-skill architecture" width="900" />
 </p>
 
-Dieses Diagramm zeigt, wie eine Anfrage über `catalog.json` zum passenden Skill geleitet, installiert und übergeben wird.
+Dieses Diagramm zeigt, wie eine Anfrage über `skills/anything-skill/catalog.json` zum passenden Skill geleitet, installiert und übergeben wird.
 
 Mit einem Befehl installieren oder den Agenten damit beauftragen:
 
@@ -28,7 +28,7 @@ npx skills add justjavac/anything-skill
 ```
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 </details>
@@ -107,7 +107,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ## 🚀 Dieses Skill installieren
 
-Dieses Repository ist selbst ein installierbares Agent Skill: `SKILL.md` im Wurzelverzeichnis definiert die Routing-Regeln, `catalog.json` ist der maschinenlesbare Katalog.
+Dieses Repository ist selbst ein installierbares Agent Skill: `skills/anything-skill/SKILL.md` im Wurzelverzeichnis definiert die Routing-Regeln, `skills/anything-skill/catalog.json` ist der maschinenlesbare Katalog.
 
 ### Für Menschen
 
@@ -118,13 +118,13 @@ npx skills add justjavac/anything-skill
 ### Für AI Agents
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 ### So funktioniert der Anything Skill
 
 1. **Anfrage analysieren**: Ziel, gewünschtes Ergebnis, Host-Agent, Einschränkungen und Berechtigung.
-2. **Abgleichen und bewerten**: `catalog.json` lesen, nach `intents` abgleichen und nach Passung sortieren; Sterne sind nur ein Signal.
+2. **Abgleichen und bewerten**: `skills/anything-skill/catalog.json` lesen, nach `intents` abgleichen und nach Passung sortieren; Sterne sind nur ein Signal.
 3. **Bestätigen**: ein bis drei Kandidaten mit Begründung vorlegen und auf die Bestätigung warten.
 4. **Installieren**: nach Bestätigung den gewählten Skill mit `npx skills add <owner>/<repo>` installieren.
 5. **Prüfen und übergeben**: prüfen, dass der Skill geladen ist, und die Aufgabe übergeben. Bei Fehlern zurück zur Kandidatenliste.
@@ -165,7 +165,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
   --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
 ```
 
-Für einen neuen Eintrag: Repository-URL, einzeilige Zusammenfassung, Fähigkeits-Tags (`intents` in `catalog.json`) und Form angeben und in allen READMEs nach Sternen einsortieren. Vollständige Anleitung in `AGENTS.md`.
+Für einen neuen Eintrag: Repository-URL, einzeilige Zusammenfassung, Fähigkeits-Tags (`intents` in `skills/anything-skill/catalog.json`) und Form angeben und in allen READMEs nach Sternen einsortieren. Vollständige Anleitung in `AGENTS.md`.
 
 
 ## 📄 Lizenz

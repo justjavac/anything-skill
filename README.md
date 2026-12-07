@@ -19,7 +19,7 @@
   <img src="assets/banner.svg" alt="anything-skill architecture" width="900" />
 </p>
 
-This diagram shows how a request is routed through `catalog.json` to a matched skill, installed, and handed over.
+This diagram shows how a request is routed through `skills/anything-skill/catalog.json` to a matched skill, installed, and handed over.
 
 Install with one command, or ask your agent to install it:
 
@@ -28,7 +28,7 @@ npx skills add justjavac/anything-skill
 ```
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 </details>
@@ -107,7 +107,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ## 🚀 How to install this skill
 
-This repository is itself an installable Agent Skill: the root `SKILL.md` defines routing rules and `catalog.json` is the machine-readable catalog.
+This repository is itself an installable Agent Skill: the root `skills/anything-skill/SKILL.md` defines routing rules and `skills/anything-skill/catalog.json` is the machine-readable catalog.
 
 ### If you are human
 
@@ -118,13 +118,13 @@ npx skills add justjavac/anything-skill
 ### If you are an AI Agent
 
 ```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/skills/anything-skill/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
 ```
 
 ### How the Anything Skill works
 
 1. **Parse the request** — target, desired output, host agent, constraints, and authorization.
-2. **Match and rank** — read `catalog.json`, match `intents`, and rank by fit; stars are only a heat signal.
+2. **Match and rank** — read `skills/anything-skill/catalog.json`, match `intents`, and rank by fit; stars are only a heat signal.
 3. **Confirm** — present one to three candidates with reasons, then wait for your confirmation.
 4. **Install** — after confirmation, install the chosen skill with `npx skills add <owner>/<repo>`.
 5. **Verify and hand over** — confirm the skill is loaded, then hand the task to it. On failure, return to the candidate list.
@@ -165,7 +165,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
   --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
 ```
 
-To add an entry, provide a repository URL, a one-line summary, capability tags (in `catalog.json` `intents`) and the install form, then insert it at the correct star position in every README. See `AGENTS.md` for the full maintenance guide.
+To add an entry, provide a repository URL, a one-line summary, capability tags (in `skills/anything-skill/catalog.json` `intents`) and the install form, then insert it at the correct star position in every README. See `AGENTS.md` for the full maintenance guide.
 
 
 ## 📄 License
