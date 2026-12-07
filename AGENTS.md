@@ -20,8 +20,9 @@ The repository root contains:
 | `catalog.json` | Machine-readable catalog: 55 entries with `repo`, `stars`, `form`, `category`, `intents`, `summary` |
 | `LICENSE` | MIT License, © 2026 justjavac |
 | `assets/banner.svg` | Architecture-style hero diagram (seven languages) |
-| `assets/workflow-install.svg` | Workflow diagram of the post-install behavior (seven languages) |
 | `.archify/` | Archify working folders and receipts; ignored by Git |
+
+The READMEs put the 55-row skill list immediately after the hero so visitors see the catalog first. The post-install routing flow is described in text under the install section; there is no workflow diagram.
 
 The list deliberately excludes similarly named computer-vision models (Segment Anything, Depth Anything, Edit Anything) and non-agent applications (AnythingLLM). They are not Agent Skills.
 
@@ -93,28 +94,26 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
 
 Update the snapshot date in all seven READMEs and in `catalog.json` whenever you refresh. Keep the table order consistent with the new numbers.
 
-### 3.3 Regenerating the two SVG diagrams
+### 3.3 Regenerating the hero SVG
 
-Both diagrams are authored with the Archify skill (`tt-a1i/archify`). For each language, copy the corresponding `candidate.json` under `.archify/`, translate every visible string (`label`, `sublabel`, `tag`, `meta.title`, phase/group/lane names, card text, and edge labels), set `meta.locale`, and add `meta.translations` for `diagram.description.architecture` and `diagram.description.workflow` so the SVG footer caption is localized too. Then run:
+The hero diagram is authored with the Archify skill (`tt-a1i/archify`). For each language, copy the corresponding architecture `candidate.json` under `.archify/`, translate every visible string (`label`, `sublabel`, `tag`, `meta.title`, phase/group/lane names, card text, and edge labels), set `meta.locale`, and add `meta.translations` for `diagram.description.architecture` so the SVG footer caption is localized too. Then run:
 
 ```bash
 node <archify>/bin/archify.mjs finalize architecture <candidate.json> <hero.html> --quality showcase --json
-node <archify>/bin/archify.mjs finalize workflow <candidate.json> <workflow.html> --quality showcase --json
 node <archify>/bin/export-svg.mjs <hero.html> <staging>/banner.svg auto
-node <archify>/bin/export-svg.mjs <workflow.html> <staging>/workflow-install.svg auto
 ```
 
-`export-svg.mjs` refuses to overwrite an existing file and publishes via a hard link. Export to a fresh path under `.archify/`, then move the result onto `assets/<name>.svg`; do not delete the old file first, because bulk deletion can be blocked by the host safety layer. Workflow diagrams whose labels grow in a given language may fail with `workflow/explicit-pin-conflict`; removing `fromSide`, `toSide`, and `bias` from the `e-blocked-rank` edge is the usual fix, and shortening that edge label (for example `de`: `Erneut`) resolves `composition/proper-crossing`.
+`export-svg.mjs` refuses to overwrite an existing file and publishes via a hard link. Export to a fresh path under `.archify/`, then move the result onto `assets/<name>.svg`; do not delete the old file first, because bulk deletion can be blocked by the host safety layer.
 
 Use language-specific output names (for example `assets/banner.ja.svg`) and update the `<img src>` line in the matching README. From `docs/README.<lang>.md`, image and license links must use `../assets/` and `../LICENSE`. Do not edit exported SVG text by hand — regenerate from the candidate instead.
 
 ### 3.4 Adding or updating a language README
 
 - Translation files live in `docs/`; the English default stays at the repository root.
-- Keep the same section order as `README.md`: hero, install, workflow figure, skill table, quick routing, inclusion criteria, data source, License.
+- Keep the same section order as `README.md`: hero, skill table, install, quick routing, inclusion criteria, data source, License. The skill table must come immediately after the hero so visitors see the catalog first.
 - Keep the seven language links at the hero consistent across all files.
 - The table row count, repository names, and star numbers must match `catalog.json` exactly.
-- Both image references (the `<img src>` hero and the workflow image) must point to that language's SVG versions.
+- The hero `<img src>` must point to that language's banner SVG version.
 
 ## 4. Repository conventions
 
