@@ -22,7 +22,7 @@ The repository root contains:
 | `assets/banner.svg` | Architecture-style hero diagram (seven languages) |
 | `.archify/` | Archify working folders and receipts; ignored by Git |
 
-The READMEs put the 55-row skill list immediately after the hero so visitors see the catalog first. The post-install routing flow is described in text under the install section; there is no workflow diagram.
+The READMEs put the 55-row skill list immediately after the hero so visitors see the catalog first. Between the hero and the list there is a collapsed `<details>` block holding the architecture diagram, a short explanation, and both install methods (`npx skills add` and the agent prompt). A fuller install section with the five-step routing flow stays after the list. There is no workflow diagram.
 
 The list deliberately excludes similarly named computer-vision models (Segment Anything, Depth Anything, Edit Anything) and non-agent applications (AnythingLLM). They are not Agent Skills.
 
@@ -110,7 +110,8 @@ Use language-specific output names (for example `assets/banner.ja.svg`) and upda
 ### 3.4 Adding or updating a language README
 
 - Translation files live in `docs/`; the English default stays at the repository root.
-- Keep the same section order as `README.md`: hero, skill table, install, quick routing, inclusion criteria, data source, License. The skill table must come immediately after the hero so visitors see the catalog first.
+- Keep the same section order as `README.md`: hero, collapsed details block, skill table, install, quick routing, inclusion criteria, data source, License. The skill table must come right after the details block so visitors see the catalog first.
+- The collapsed details block must contain that language's banner SVG, a one-line explanation, and both install methods (`npx skills add justjavac/anything-skill` and the agent prompt).
 - Keep the seven language links at the hero consistent across all files.
 - The table row count, repository names, and star numbers must match `catalog.json` exactly.
 - The hero `<img src>` must point to that language's banner SVG version.
