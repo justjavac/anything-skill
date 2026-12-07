@@ -158,14 +158,6 @@
       "summary": "对话式动效引擎：描述感受即可生成动画"
     },
     {
-      "repo": "AIshihzong/awesome-reverse-engineer-anything",
-      "stars": 1153,
-      "form": "索引",
-      "category": "索引",
-      "intents": ["REA 案例", "逆向工程案例库", "开源复刻清单"],
-      "summary": "双语 REA 逆向案例精选，逐条核验是否真正使用 REA"
-    },
-    {
       "repo": "erkamyaman/safe-anything",
       "stars": 1043,
       "form": "MCP/插件",
@@ -238,14 +230,6 @@
       "summary": "把任意软件自动生成生产级 Agent Skill"
     },
     {
-      "repo": "maluramichael/awesome-reverse-engineer-anything",
-      "stars": 485,
-      "form": "索引",
-      "category": "索引",
-      "intents": ["逆向项目榜", "逆向趋势", "REA 项目发现"],
-      "summary": "逆向工程趋势项目榜，每日刷新 star 趋势"
-    },
-    {
       "repo": "SYuan03/Skill-Anything",
       "stars": 361,
       "form": "Skill",
@@ -292,6 +276,14 @@
       "category": "内容",
       "intents": ["项目驱动学习", "掌握检验", "学科学习", "learn any subject", "project based learning"],
       "summary": "项目驱动 + 权威来源校验，掌握任意学科的可复用技能"
+    },
+    {
+      "repo": "clockless-org/html-anything",
+      "stars": 173,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["任意文件转 HTML", "交互式页面生成", "数据可视化分享", "html anything"],
+      "summary": "把聊天记录、PDF、转录、代码等任意文件转成美观、可交互、可分享的 HTML 页面"
     },
     {
       "repo": "Speedrunlab/reverse-engineer-anything-self-learning-loop",
@@ -374,20 +366,28 @@
       "summary": "为无 API 的软件构建 REST / MCP / CLI 数据桥"
     },
     {
+      "repo": "wanshuiyin/ARIS-Anything",
+      "stars": 58,
+      "form": "Skill",
+      "category": "元能力",
+      "intents": ["ARIS 研究流程", "科研五步循环", "对抗式审阅", "研究自动化"],
+      "summary": "将 ARIS 五步研究循环泛化到任意研究主题，覆盖计划、起草、对抗审阅与修订"
+    },
+    {
+      "repo": "wquguru/rea-anything",
+      "stars": 56,
+      "form": "工具/Skill",
+      "category": "逆向",
+      "intents": ["在线 REA", "逆向任意应用", "APK 逆向", "DSH + REA"],
+      "summary": "基于 DSH + REA 的在线逆向工程工具，支持 APK / IPA 反编译与分析"
+    },
+    {
       "repo": "ojspace/md-anything",
       "stars": 52,
       "form": "CLI/MCP",
       "category": "集成",
       "intents": ["文件转 Markdown", "文档 AI 预处理", "Markdown JSON 转换"],
       "summary": "任意文件 → AI 友好的 Markdown + JSON"
-    },
-    {
-      "repo": "valorisa/Reverse-Engineer-Anything",
-      "stars": 51,
-      "form": "教程",
-      "category": "索引",
-      "intents": ["REA 法语教程", "逆向教学", "二进制分析入门"],
-      "summary": "法语 REA 教学指南：用编码 Agent 分析应用与二进制"
     },
     {
       "repo": "ttttccxxui/AnythingButLaw",
@@ -398,12 +398,68 @@
       "summary": "面向律师的 9 个非法律业务分析框架"
     },
     {
+      "repo": "grandamenium/jev-anything",
+      "stars": 45,
+      "form": "Skill",
+      "category": "元能力",
+      "intents": ["JEV 决策层", "决策设计", "有界决策系统", "decision layer"],
+      "summary": "设计、构建、测试与调优有界 JEV 决策层的 Agent Skill"
+    },
+    {
+      "repo": "lowwwbank/anything-to-course",
+      "stars": 43,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["任意材料转课程", "学习科学", "自学包生成", "material to course"],
+      "summary": "把任意材料转成基于学习科学的自学课程包，含检索练习与间隔重复"
+    },
+    {
+      "repo": "Alchemist-Jo/textbook-anything",
+      "stars": 38,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["STEM 教材", "大学教材讲解", "前置知识梳理", "textbook"],
+      "summary": "面向大学 STEM 教材的 Agent Skill：梳理前置知识、清晰讲解章节并生成配套练习"
+    },
+    {
+      "repo": "howardtuan/Anything-to-Journal",
+      "stars": 33,
+      "form": "Skill",
+      "category": "内容",
+      "intents": ["研究材料转论文", "期刊稿件", "学术写作", "research to journal"],
+      "summary": "把研究材料转成可投稿期刊格式的论文手稿"
+    },
+    {
+      "repo": "galyarderlabs/forge-anything",
+      "stars": 31,
+      "form": "Skill",
+      "category": "元能力",
+      "intents": ["AI Agent 锻造", "任意任务自动化", "forge anything", "构建工具"],
+      "summary": "用 AI Agent 锻造任意事物的技能集与工作流"
+    },
+    {
+      "repo": "EL4CTEO/anything-anything",
+      "stars": 31,
+      "form": "CLI/Skill",
+      "category": "元能力",
+      "intents": ["自定义 anything 工具", "生成 xxx-anything", "一行描述生成工具", "make anything tool"],
+      "summary": "一句话描述即可让编码 Agent 构建你自己的 -anything 工具，并用示例验证"
+    },
+    {
       "repo": "vesperchinn/learn-anything-skill",
       "stars": 28,
       "form": "Skill",
       "category": "内容",
       "intents": ["多语言学习教练", "引导式学习", "学习技能包", "learning coach", "guided learning"],
       "summary": "多语言 Agent 技能包：引导式学习教练"
+    },
+    {
+      "repo": "Abel-ai-lab/predict-anything",
+      "stars": 28,
+      "form": "Skill",
+      "category": "其他",
+      "intents": ["量化预测", "交易 AI", "市场因果分析", "predict anything"],
+      "summary": "面向量化与交易 Agent 的因果市场分析、策略发现与回测技能集"
     },
     {
       "repo": "Nar101/learn-anything",
