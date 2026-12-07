@@ -41,8 +41,6 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ![anything-skill workflow](../assets/workflow-install.es.svg)
 
-<sub>Flujo de trabajo posterior a la instalación generado con [Archify](https://github.com/tt-a1i/archify).</sub>
-
 > La ingeniería inversa y la captura de tráfico requieren autorización legal. Este skill nunca ejecuta scripts remotos sin revisar ni muestra credenciales.
 
 ## 📚 Lista de skills
