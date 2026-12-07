@@ -7,42 +7,10 @@
 </p>
 
 <p align="center">
-  <strong>Enrutamos cualquier petición de "hacer X con cualquier cosa" al skill correcto, lo instalamos y le pasamos la tarea.</strong>
+  Un meta-skill de enrutamiento que coincide, instala y entrega cada petición "hacer X con cualquier cosa" al skill correcto — 55 Agent Skills en una lista.
 </p>
-
-<p align="center">
-  ¿Quieres hacer ingeniería inversa de cualquier app, descargar cualquier recurso, analizar cualquier código, organizar cualquier artículo o aprender cualquier curso?<br />
-  Instala este skill y di lo que necesitas a tu agente. Buscará, recomendará e instalará el skill adecuado entre 55 Agent Skills.
-</p>
-
-<p align="center">
-  <img src="../assets/banner.es.svg" alt="anything-skill overview" width="900" />
-</p>
-
 
 </div>
-
-## 🚀 Cómo instalar este skill
-
-Este repositorio es en sí un Agent Skill instalable: `SKILL.md` en la raíz define las reglas de enrutamiento y `catalog.json` es el catálogo legible por máquina.
-
-### Si eres humano
-
-```bash
-npx skills add justjavac/anything-skill
-```
-
-### Si eres un AI Agent
-
-```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
-```
-
-### Cómo funciona el Anything Skill
-
-![anything-skill workflow](../assets/workflow-install.es.svg)
-
-> La ingeniería inversa y la captura de tráfico requieren autorización legal. Este skill nunca ejecuta scripts remotos sin revisar ni muestra credenciales.
 
 ## 📚 Lista de skills
 
@@ -108,6 +76,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | 54 | [leileqiTHU/reverse-cli-anything](https://github.com/leileqiTHU/reverse-cli-anything) | 8 | Skill | Ingeniería inversa | Reverse engineer closed-source desktop software into agent-ready CLIs; verified on CapCut and Axure |
 | 55 | [sshah03/resurrect-anything](https://github.com/sshah03/resurrect-anything) | 8 | Skill | Otro | Bring back lost Flash games, dead sites and discontinued products from surviving traces |
 
+
 ## 🧭 Enrutamiento rápido
 
 | Qué quieres hacer | Primera opción | Alternativas |
@@ -122,6 +91,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | Generar un Agent Skill | `SkillAnything` | `anything-to-skill`, `Skill-Anything` |
 | Revisión de seguridad / UI | `safe-anything` | `unslop-anything` |
 
+
 ## ✅ Criterios de inclusión
 
 1. Skill instalable, paquete, CLI + Skill o herramienta MCP para agentes de programación (Claude Code, Codex, Cursor, WorkBuddy, etc.).
@@ -129,6 +99,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 3. Documentación clara de instalación y uso; se excluyen implementaciones de artículos y herramientas ajenas a agentes.
 
 **Excluidos explícitamente: modelos CV con nombres similares (Segment Anything, Depth Anything, Edit Anything) y apps como AnythingLLM.**
+
 
 ## 🔄 Mantenimiento y fuente de datos
 
@@ -141,6 +112,28 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
 
 Para añadir una entrada, aporta la URL, un resumen de una línea, etiquetas de capacidad (`intents` en `catalog.json`) y el formato; insértala en orden de estrellas en todos los README. Guía completa en `AGENTS.md`.
 
+
 ## 📄 Licencia
 
 [MIT](../LICENSE) © 2026 justjavac
+
+
+## 🚀 Cómo instalar este skill
+
+Este repositorio es en sí un Agent Skill instalable: `SKILL.md` en la raíz define las reglas de enrutamiento y `catalog.json` es el catálogo legible por máquina.
+
+### Si eres humano
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+### Si eres un AI Agent
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+### Cómo funciona el Anything Skill
+
+> La ingeniería inversa y la captura de tráfico requieren autorización legal. Este skill nunca ejecuta scripts remotos sin revisar ni muestra credenciales.
