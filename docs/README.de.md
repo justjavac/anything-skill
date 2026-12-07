@@ -7,42 +7,10 @@
 </p>
 
 <p align="center">
-  <strong>Wir leiten jede Anfrage „X mit beliebigem Objekt" an den passenden Skill weiter, installieren ihn und übergeben die Aufgabe.</strong>
+  Ein Router-Meta-Skill, der jede Anfrage zum passenden Skill zuordnet, installiert und übergibt — 55 Agent Skills in einer Liste.
 </p>
-
-<p align="center">
-  Beliebige App reverse-engineeren, beliebige Ressourcen herunterladen, beliebigen Code analysieren, Artikel aufbereiten oder Kurse lernen?<br />
-  Installieren Sie diesen Skill und beschreiben Sie Ihr Anliegen. Er findet, empfiehlt und installiert den passenden Skill aus 55 Agent Skills.
-</p>
-
-<p align="center">
-  <img src="../assets/banner.de.svg" alt="anything-skill overview" width="900" />
-</p>
-
 
 </div>
-
-## 🚀 Dieses Skill installieren
-
-Dieses Repository ist selbst ein installierbares Agent Skill: `SKILL.md` im Wurzelverzeichnis definiert die Routing-Regeln, `catalog.json` ist der maschinenlesbare Katalog.
-
-### Für Menschen
-
-```bash
-npx skills add justjavac/anything-skill
-```
-
-### Für AI Agents
-
-```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
-```
-
-### So funktioniert der Anything Skill
-
-![anything-skill workflow](../assets/workflow-install.de.svg)
-
-> Reverse Engineering und Packet Capture erfordern eine rechtliche Berechtigung. Dieses Skill führt keine ungeprüften Remote-Installationsskripte aus und gibt keine Zugangsdaten aus.
 
 ## 📚 Skill-Liste
 
@@ -108,6 +76,34 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | 54 | [leileqiTHU/reverse-cli-anything](https://github.com/leileqiTHU/reverse-cli-anything) | 8 | Skill | Reverse Engineering | Reverse engineer closed-source desktop software into agent-ready CLIs; verified on CapCut and Axure |
 | 55 | [sshah03/resurrect-anything](https://github.com/sshah03/resurrect-anything) | 8 | Skill | Sonstige | Bring back lost Flash games, dead sites and discontinued products from surviving traces |
 
+
+## 🚀 Dieses Skill installieren
+
+Dieses Repository ist selbst ein installierbares Agent Skill: `SKILL.md` im Wurzelverzeichnis definiert die Routing-Regeln, `catalog.json` ist der maschinenlesbare Katalog.
+
+### Für Menschen
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+### Für AI Agents
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+### So funktioniert der Anything Skill
+
+1. **Anfrage analysieren**: Ziel, gewünschtes Ergebnis, Host-Agent, Einschränkungen und Berechtigung.
+2. **Abgleichen und bewerten**: `catalog.json` lesen, nach `intents` abgleichen und nach Passung sortieren; Sterne sind nur ein Signal.
+3. **Bestätigen**: ein bis drei Kandidaten mit Begründung vorlegen und auf die Bestätigung warten.
+4. **Installieren**: nach Bestätigung den gewählten Skill mit `npx skills add <owner>/<repo>` installieren.
+5. **Prüfen und übergeben**: prüfen, dass der Skill geladen ist, und die Aufgabe übergeben. Bei Fehlern zurück zur Kandidatenliste.
+
+> Reverse Engineering und Packet Capture erfordern eine rechtliche Berechtigung. Dieses Skill führt keine ungeprüften Remote-Installationsskripte aus und gibt keine Zugangsdaten aus.
+
+
 ## 🧭 Schnellrouting
 
 | Was Sie tun möchten | Erste Wahl | Alternativen |
@@ -122,6 +118,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 | Agent Skill erzeugen | `SkillAnything` | `anything-to-skill`, `Skill-Anything` |
 | Sicherheits- / UI-Prüfung | `safe-anything` | `unslop-anything` |
 
+
 ## ✅ Aufnahmekriterien
 
 1. Installierbares Skill, Skill-Paket, CLI + Skill oder MCP-Werkzeug für Coding-Agents (Claude Code, Codex, Cursor, WorkBuddy usw.).
@@ -129,6 +126,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 3. Klare Installations- und Nutzungsdokumentation; Papierimplementierungen und Nicht-Agent-Werkzeuge sind ausgeschlossen.
 
 **Ausdrücklich ausgeschlossen: gleichnamige CV-Modelle (Segment Anything, Depth Anything, Edit Anything) und Apps wie AnythingLLM.**
+
 
 ## 🔄 Wartung und Datenquelle
 
@@ -140,6 +138,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
 ```
 
 Für einen neuen Eintrag: Repository-URL, einzeilige Zusammenfassung, Fähigkeits-Tags (`intents` in `catalog.json`) und Form angeben und in allen READMEs nach Sternen einsortieren. Vollständige Anleitung in `AGENTS.md`.
+
 
 ## 📄 Lizenz
 
