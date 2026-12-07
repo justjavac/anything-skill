@@ -41,7 +41,7 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ![anything-skill workflow](../assets/workflow-install.zh.svg)
 
-<sub>生态路由总览，由 [Archify](https://github.com/tt-a1i/archify) 生成。</sub>
+<sub>安装后的工作流程图，由 [Archify](https://github.com/tt-a1i/archify) 生成。</sub>
 
 > 逆向、抓包等能力仅在你对目标具备合法授权时使用；本技能不会运行未审阅的远程安装脚本，也不会输出任何认证 Token。
 
