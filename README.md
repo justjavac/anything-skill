@@ -3,6 +3,10 @@
 <h1 align="center" style="font-size: 3.2rem; letter-spacing: -0.03em;">anything-skill</h1>
 
 <p align="center">
+  <sub><strong>English</strong> · <a href="docs/README.zh.md">简体中文</a> · <a href="docs/README.ja.md">日本語</a> · <a href="docs/README.ko.md">한국어</a> · <a href="docs/README.es.md">Español</a> · <a href="docs/README.fr.md">Français</a> · <a href="docs/README.de.md">Deutsch</a></sub>
+</p>
+
+<p align="center">
   <strong>Route any "do X with anything" request to the right skill, install it, and hand the task over.</strong>
 </p>
 
@@ -15,9 +19,6 @@
   <img src="assets/banner.svg" alt="anything-skill overview" width="900" />
 </p>
 
-<p align="center">
-  <sub>**English** · [简体中文](docs/README.zh.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Español](docs/README.es.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md)</sub>
-</p>
 
 </div>
 
