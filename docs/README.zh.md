@@ -1,0 +1,147 @@
+<div align="center">
+
+<h1 align="center" style="font-size: 3.2rem; letter-spacing: -0.03em;">anything-skill</h1>
+
+<p align="center">
+  <strong>把「对任意 X 做某件事」的需求，路由到正确的 skill，并帮你安装、移交给它执行。</strong>
+</p>
+
+<p align="center">
+  想逆向任意软件、下载任意资源、分析任意代码、整理任意文章、学习任意课程？<br />
+  安装本技能后，直接对 Agent 说出需求，它会从 55 个 Agent Skill 项目中匹配、推荐并安装对应技能。
+</p>
+
+<p align="center">
+  <img src="../assets/banner.zh.svg" alt="anything-skill overview" width="900" />
+</p>
+
+<p align="center">
+  <sub>[**English**](../README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)</sub>
+</p>
+
+</div>
+
+## 🚀 如何安装本 Skill
+
+本仓库本身就是一个可安装的 Agent Skill：根目录 `SKILL.md` 定义路由规则，`catalog.json` 提供机器可读的技能目录。
+
+### 如果你是人类
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+### 如果你是 AI Agent
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+### Anything Skill 如何工作
+
+![anything-skill workflow](../assets/workflow-install.zh.svg)
+
+<sub>生态路由总览，由 [Archify](https://github.com/tt-a1i/archify) 生成。</sub>
+
+> 逆向、抓包等能力仅在你对目标具备合法授权时使用；本技能不会运行未审阅的远程安装脚本，也不会输出任何认证 Token。
+
+## 📚 技能列表
+
+收录 55 个面向 AI Agent 的 Skill、Skill 包、CLI + Skill、MCP 工具与 skill 生成器。按 GitHub star 数降序排列，数据快照为 2026-12-07。
+
+> 项目一句话简介保留上游英文原文，导航与说明已本地化。
+
+| # | 项目 | Stars | 形态 | 类别 | 简介 |
+|---:|---|---:|---|---|---|
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 491,524 | Skill/CLI | 逆向 | 逆向任意应用与原生二进制，从行为分析到复刻重构；生态核心项目 |
+| 2 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 95,672 | Skill | 内容 | 把任意代码转成可交互知识图谱，支持检索、问答与多端 Agent |
+| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 71,517 | CLI/Skill | 元能力 | 把任意软件改造成 Agent 原生 CLI 的生成器与 CLI Hub |
+| 4 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 49,621 | CLI/Skill | 逆向 | 理解任意软件的工作原理，并用自己的代码复刻实现 |
+| 5 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 14,716 | Skill/CLI | 逆向 | 渐进式把任意语言应用重写为 Rust，逐步对比验证行为一致性 |
+| 6 | [htdt/godogen](https://github.com/htdt/godogen) | 7,568 | Skill | 创作 | 面向 Claude Code / Codex 的游戏开发与引擎渲染技能集 |
+| 7 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 6,826 | Skill/CLI | 逆向 | 只重写最慢的 5%：性能剖析、热点函数移植与等价验证 |
+| 8 | [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) | 6,646 | Skill | 内容 | 公众号/网页/YouTube/PDF 等多源内容 → 播客、PPT、思维导图、测验 |
+| 9 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 5,996 | Skill/引擎 | 创作 | Render Anything Engine：用自然语言生成视频、动效、3D 与游戏 |
+| 10 | [aicodeking/leanrea](https://github.com/aicodeking/leanrea) | 5,396 | Skill | 逆向 | 8 KB 轻量 REA 替代方案，纯 CLI、无 MCP，更快更省 |
+| 11 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | 4,289 | CLI/Skill | 集成 | 把任意网站变成 Agent 可调用的 API，站点变更后可自愈 |
+| 12 | [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | 3,965 | CLI/MCP | 集成 | 浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server |
+| 13 | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | 3,928 | Skill | 内容 | 任意主题 → 带配音与字幕的黑底动效讲解视频 |
+| 14 | [yb2460/harness-anything](https://github.com/yb2460/harness-anything) | 3,329 | CLI/MCP | 集成 | WPS / Office / Zotero / Photoshop 等软件的 Agent 控制中枢 |
+| 15 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 3,198 | Skill | 质量 | 识别并修复 Web / App 中「一眼 AI 味」的 UI 与 UX |
+| 16 | [cranebeaker/coop-anything](https://github.com/cranebeaker/coop-anything) | 2,281 | MCP/Skill | 创作 | 让 Agent 逆向单人游戏并改造为联机/分屏合作模式 |
+| 17 | [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5) | 2,271 | Skill | 内容 | 面向儿童、经理、工程师等不同受众的任意主题通俗解释 |
+| 18 | [NabilRFG12/Reverse-Engineer-anything](https://github.com/NabilRFG12/Reverse-Engineer-anything) | 1,411 | 工具/Skill | 逆向 | Agent 驱动的逆向工程：从应用行为到原生二进制 |
+| 19 | [nexu-io/motion-anything](https://github.com/nexu-io/motion-anything) | 1,157 | 引擎/Skill | 创作 | 对话式动效引擎：描述感受即可生成动画 |
+| 20 | [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | 1,153 | 索引 | 索引 | 双语 REA 逆向案例精选，逐条核验是否真正使用 REA |
+| 21 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 1,043 | MCP/插件 | 质量 | 代码与 Agent 安全审查：110 条规则、9 种语言、MCP / GitHub Action |
+| 22 | [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) | 858 | MCP | 集成 | 企业 Agent Harness 与 MCP 网关，600+ 连接器与治理能力 |
+| 23 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 829 | 工具 | 创作 | 玩游戏学任意知识 |
+| 24 | [ChenChenyaqi/learn-anything](https://github.com/ChenChenyaqi/learn-anything) | 586 | Skill | 内容 | 递归式学习系统：苏格拉底式深挖 + TDD 式练习 |
+| 25 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | 575 | Skill/CLI | 逆向 | 删除死代码、依赖与资源，仅在测试仍通过时保留每次删减 |
+| 26 | [gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt) | 566 | Skill | 创作 | 一张图片 → 按图校准的 3D 雕塑，含 Blender 回放与延时摄影 |
+| 27 | [Fanqi89/dsh-craft-anything](https://github.com/Fanqi89/dsh-craft-anything) | 525 | 插件 | 逆向 | 把 craft-anything 接入 DeepSeek Harness 的 MCP 桥 |
+| 28 | [QuZhan51496/paper2anything](https://github.com/QuZhan51496/paper2anything) | 519 | Skill | 内容 | 论文 PDF → 幻灯片、海报、网页、小红书帖、公众号文章 |
+| 29 | [AgentSkillOS/SkillAnything](https://github.com/AgentSkillOS/SkillAnything) | 486 | CLI/Skill | 元能力 | 把任意软件自动生成生产级 Agent Skill |
+| 30 | [maluramichael/awesome-reverse-engineer-anything](https://github.com/maluramichael/awesome-reverse-engineer-anything) | 485 | 索引 | 索引 | 逆向工程趋势项目榜，每日刷新 star 趋势 |
+| 31 | [SYuan03/Skill-Anything](https://github.com/SYuan03/Skill-Anything) | 361 | Skill | 内容 | 任意来源（PDF/视频/网页/音频）→ 含测验与间隔重复的交互学习包 |
+| 32 | [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) | 350 | Skill/应用 | 内容 | 开源 AI 家教：苏格拉底式自适应课程与自托管 Web 应用 |
+| 33 | [cmu-l3/gym-anything](https://github.com/cmu-l3/gym-anything) | 311 | CLI | 元能力 | 把任意软件变成 Agent 可训练的环境 |
+| 34 | [nengong/download-anything](https://github.com/nengong/download-anything) | 283 | CLI/Skill | 集成 | 面向 Agent 与终端的全能下载归档：视频、文档、网盘、音乐、论文、图书 |
+| 35 | [ItamarZand88/CLI-Anything-WEB](https://github.com/ItamarZand88/CLI-Anything-WEB) | 258 | 插件 | 元能力 | 为任意 Web 应用生成生产级 Python CLI 的 Claude Code 插件 |
+| 36 | [read2017/learn-anything-with-AI](https://github.com/read2017/learn-anything-with-AI) | 209 | Skill | 内容 | 项目驱动 + 权威来源校验，掌握任意学科的可复用技能 |
+| 37 | [Speedrunlab/reverse-engineer-anything-self-learning-loop](https://github.com/Speedrunlab/reverse-engineer-anything-self-learning-loop) | 159 | Skill | 逆向 | 分析 → 复刻 → 对比 → 修复的逆向自学习闭环 |
+| 38 | [PiaoyangGuohai1/cli-anything-zotero](https://github.com/PiaoyangGuohai1/cli-anything-zotero) | 143 | CLI/MCP | 集成 | Zotero 70+ CLI 命令，让 AI 管理文献库 |
+| 39 | [AetherLabsAI/GameAnything](https://github.com/AetherLabsAI/GameAnything) | 141 | Skill | 创作 | 把照片、视频、小说等任意素材变成可玩的游戏世界 |
+| 40 | [giveen/decomp.anything](https://github.com/giveen/decomp.anything) | 118 | 工具 | 逆向 | decomp.wtf 分支：PE 匹配、MinGW/clang-cl 工具链、可选 REA MCP 桥 |
+| 41 | [paveldevyatov/refund-anything-ai-prompt](https://github.com/paveldevyatov/refund-anything-ai-prompt) | 106 | Prompt/Skill | 其他 | 退款谈判 Agent 技能：礼貌函件到升级路径 |
+| 42 | [boracomet/go-anything](https://github.com/boracomet/go-anything) | 101 | Skill/CLI | 逆向 | 渐进式把应用重写为 Go 并逐步验证行为 |
+| 43 | [smartworldarafath/REA_Skill](https://github.com/smartworldarafath/REA_Skill) | 80 | Skill | 逆向 | 21 个 REA 技能 + 500 条提示词合集 |
+| 44 | [Jasper0122/CLI-Anything-Arcgis-Pro](https://github.com/Jasper0122/CLI-Anything-Arcgis-Pro) | 74 | CLI/MCP | 元能力 | ArcGIS Pro 的 Agent 原生 CLI 与实时 MCP 桥 |
+| 45 | [gabrielekarra/mcp-anything](https://github.com/gabrielekarra/mcp-anything) | 70 | CLI/MCP | 集成 | 评估任意 MCP 服务器的 Agent 友好度，也可从 OpenAPI 生成服务器 |
+| 46 | [Artesiana/bridge-anything](https://github.com/Artesiana/bridge-anything) | 63 | Skill | 集成 | 为无 API 的软件构建 REST / MCP / CLI 数据桥 |
+| 47 | [ojspace/md-anything](https://github.com/ojspace/md-anything) | 52 | CLI/MCP | 集成 | 任意文件 → AI 友好的 Markdown + JSON |
+| 48 | [valorisa/Reverse-Engineer-Anything](https://github.com/valorisa/Reverse-Engineer-Anything) | 51 | 教程 | 索引 | 法语 REA 教学指南：用编码 Agent 分析应用与二进制 |
+| 49 | [ttttccxxui/AnythingButLaw](https://github.com/ttttccxxui/AnythingButLaw) | 47 | Skill | 其他 | 面向律师的 9 个非法律业务分析框架 |
+| 50 | [vesperchinn/learn-anything-skill](https://github.com/vesperchinn/learn-anything-skill) | 28 | Skill | 内容 | 多语言 Agent 技能包：引导式学习教练 |
+| 51 | [Nar101/learn-anything](https://github.com/Nar101/learn-anything) | 22 | Skill | 内容 | 自适应学习 Skill：学习、练习与掌握检验 |
+| 52 | [dunialabs/kimbap](https://github.com/dunialabs/kimbap) | 16 | CLI | 元能力 | 把任意东西安全地变成 Agent 可用的 CLI |
+| 53 | [asale-ai/anything-to-skill](https://github.com/asale-ai/anything-to-skill) | 11 | CLI/Skill | 元能力 | PDF / EPUB / DOCX / 幻灯片 → Agent Skill |
+| 54 | [leileqiTHU/reverse-cli-anything](https://github.com/leileqiTHU/reverse-cli-anything) | 8 | Skill | 逆向 | 把闭源桌面软件逆向为 Agent 可用 CLI（已验证 CapCut、Axure） |
+| 55 | [sshah03/resurrect-anything](https://github.com/sshah03/resurrect-anything) | 8 | Skill | 其他 | 从残存线索中复原消失的 Flash 游戏、站点与产品 |
+
+## 🧭 按需求选择（路由速查）
+
+| 你想做的事 | 首选 | 备选 |
+|---|---|---|
+| 逆向 / 复刻任意应用 | `rea` | `leanrea`、`craft-anything`、`Reverse-Engineer-anything` |
+| 把应用改成 Rust / Go 重写 | `rust-anything` | `go-anything`、`fast-anything` |
+| 下载任意资源并归档 | `download-anything` | — |
+| 把网站 / 软件变成 API 或 CLI | `api-anything` | `bridge-anything`、`CLI-Anything`、`kimbap` |
+| 把材料变成课程 / 讲解 | `Skill-Anything`、`learn-anything` | `paper2anything`、`ELI5`、`anything2explainer` |
+| 把代码转成可查询知识图谱 | `Understand-Anything` | — |
+| 生成动效 / 视频 / 3D / 游戏 | `raea`、`motion-anything` | `godogen`、`image-to-sculpt` |
+| 为 Agent 生成可安装 skill | `SkillAnything` | `anything-to-skill`、`Skill-Anything` |
+| 安全 / UI 质量审查 | `safe-anything` | `unslop-anything` |
+
+## ✅ 收录标准
+
+1. 面向 AI Agent（Claude Code、Codex、Cursor、WorkBuddy 等）的可安装 skill、skill 包、CLI + Skill 或 MCP 工具。
+2. 能力符合 `xxx-anything` 范式：把「任意目标」转成某类可复用能力（逆向、下载、重构、转 API、生成内容等）。
+3. 有明确的安装与使用文档；纯研究论文实现、与 Agent 无关的工具不进入主榜。
+
+**明确排除：Segment Anything / Depth Anything / Edit Anything 等 CV 基础模型，以及 AnythingLLM 这类纯应用。**
+
+## 🔄 维护与数据来源
+
+Star 数通过 GitHub REST API 抓取，复现命令：
+
+```bash
+gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=100" \
+  --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
+```
+
+新增条目需提供仓库 URL、一句话简介、能力标签（写入 `catalog.json` 的 `intents`）与安装形态，并按 star 数插入所有 README 的正确位置。完整维护说明见 `AGENTS.md`。
+
+## 📄 许可证
+
+[MIT](../LICENSE) © 2026 justjavac
