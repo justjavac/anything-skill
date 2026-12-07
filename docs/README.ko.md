@@ -41,8 +41,6 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ![anything-skill workflow](../assets/workflow-install.ko.svg)
 
-<sub>설치 후 작업 흐름도, [Archify](https://github.com/tt-a1i/archify)로 생성.</sub>
-
 > 리버스 엔지니어링과 패킷 캡처는 법적 권한이 필요합니다. 검토되지 않은 원격 설치 스크립트를 실행하지 않고 자격 증명을 출력하지 않습니다.
 
 ## 📚 스킬 목록
