@@ -1,6 +1,6 @@
 ---
 name: anything-skill
-description: Router meta-skill for the AI Anything ecosystem. Use when the user asks to reverse engineer any app, download any resource, turn a website into an API, transform any material into a course/video/diagram, generate or install an xxx-anything skill, or create a skill for an agent. This skill does not perform the task itself: it matches the request to the best xxx-anything skill from its catalog, recommends candidates, installs the chosen skill after confirmation, and hands the task over.
+description: 'Router meta-skill for the AI Anything ecosystem. Use when the user asks to reverse engineer any app, download any resource, turn a website into an API, transform any material into a course/video/diagram, generate or install an xxx-anything skill, or create a skill for an agent. This skill does not perform the task itself; it matches the request to the best xxx-anything skill from its catalog, recommends candidates, installs the chosen skill after confirmation, and hands the task over.'
 version: 1.0.0
 homepage: https://github.com/justjavac/anything-skill
 ---
