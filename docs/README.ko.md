@@ -12,6 +12,27 @@
 
 </div>
 
+<details>
+<summary>📊 아키텍처, 다이어그램 및 설치 방법 (클릭하여 펼치기)</summary>
+
+<p align="center">
+  <img src="../assets/banner.ko.svg" alt="anything-skill architecture" width="900" />
+</p>
+
+이 다이어그램은 요청이 `catalog.json`을 통해 적합한 스킬로 매칭되어 설치 및 인계되는 흐름을 보여줍니다.
+
+한 줄 명령으로 설치하거나 Agent에게 요청하세요:
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+</details>
+
 ## 📚 스킬 목록
 
 Agent Skill, 스킬 팩, CLI + Skill, MCP 도구, 스킬 생성기를 포함한 55개 프로젝트. GitHub star 순, 스냅샷 2026-12-07.
