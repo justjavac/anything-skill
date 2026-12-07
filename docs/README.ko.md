@@ -3,6 +3,10 @@
 <h1 align="center" style="font-size: 3.2rem; letter-spacing: -0.03em;">anything-skill</h1>
 
 <p align="center">
+  <sub><a href="../README.md"><strong>English</strong></a> · <a href="README.zh.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a></sub>
+</p>
+
+<p align="center">
   <strong>"무엇이든 X하기" 요청을 올바른 skill로 라우팅하고, 설치한 뒤 작업을 넘깁니다.</strong>
 </p>
 
@@ -15,9 +19,6 @@
   <img src="../assets/banner.ko.svg" alt="anything-skill overview" width="900" />
 </p>
 
-<p align="center">
-  <sub>[**English**](../README.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)</sub>
-</p>
 
 </div>
 
