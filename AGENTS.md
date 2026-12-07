@@ -1,0 +1,125 @@
+# AGENTS.md — Repository Guide for AI Agents
+
+This file is the operating manual for AI agents working in this repository. Read it before making changes.
+
+## 1. What this project is
+
+`anything-skill` is both:
+
+1. An **awesome list** of 55 agent skills in the `xxx-anything` ecosystem — installable Agent Skills, skill packs, CLI + Skill tools, MCP tools, and skill generators for coding agents (Claude Code, Codex, Cursor, WorkBuddy, and others).
+2. A **router meta-skill** in its own right. Once installed, it does not perform concrete tasks itself; it matches a user's request to the right `xxx-anything` skill, recommends candidates, installs the chosen skill after confirmation, and hands the task over.
+
+The repository root contains:
+
+| File | Purpose |
+|---|---|
+| `README.md` | Default English awesome list, sorted by GitHub stars |
+| `docs/README.<lang>.md` | Translations (`zh`, `ja`, `ko`, `es`, `fr`, `de`) |
+| `SKILL.md` | The router skill definition (English) |
+| `AGENTS.md` | This guide |
+| `catalog.json` | Machine-readable catalog: 55 entries with `repo`, `stars`, `form`, `category`, `intents`, `summary` |
+| `LICENSE` | MIT License, © 2026 justjavac |
+| `assets/banner.svg` | Architecture-style hero diagram (seven languages) |
+| `assets/workflow-install.svg` | Workflow diagram of the post-install behavior (seven languages) |
+| `.archify/` | Archify working folders and receipts; ignored by Git |
+
+The list deliberately excludes similarly named computer-vision models (Segment Anything, Depth Anything, Edit Anything) and non-agent applications (AnythingLLM). They are not Agent Skills.
+
+## 2. How the router works
+
+1. Parse the user's request: target, desired output, host agent, constraints, and whether reverse engineering is authorized.
+2. Read `catalog.json` and match against `intents`, then `summary` / `category`.
+3. Rank candidates: fit first, stars only as a lightweight popularity signal (weight ≤ 0.5).
+4. Present one to three candidates with reasons. Do not install without confirmation unless the user explicitly asked you to install.
+5. Install via `npx skills add <owner>/<repo>` or the host's skill installer. Never run unreviewed remote install scripts; never print credentials.
+6. Verify the skill is loaded, then hand the task over. On failure, report honestly and return to the candidate list.
+
+## 3. Maintaining this repository
+
+### 3.1 Adding a new `xxx-anything` repository
+
+1. **Check eligibility.** The repository must be an installable Agent Skill, skill pack, CLI + Skill, MCP tool, or skill generator for coding agents, and must follow the `xxx-anything` pattern (turning "any X" into a reusable capability). Reject CV models and unrelated apps.
+2. **Collect metadata** with the GitHub API:
+
+   ```bash
+   gh api repos/<owner>/<repo> --jq '{full_name,description,stargazers_count,language,html_url}'
+   ```
+
+3. **Add one entry to `catalog.json`** with these fields:
+
+   ```json
+   {
+     "repo": "owner/repo",
+     "stars": 123,
+     "form": "Skill/CLI",
+    "category": "Reverse engineering",
+    "intents": ["capability phrase", "another phrase"],
+    "summary": "One-sentence Chinese description"
+  }
+  ```
+
+  Existing entries use Chinese category labels; preserve that convention when adding real data. `intents` are the router's primary lookup keys. Include both Chinese and English/common command phrases. Keep the array ordered by importance. Keep `entries` sorted by `stars` descending.
+
+4. **Add a row to the table in every README** (`README.md` plus all `docs/README.<lang>.md`), inserted at the correct star position, with the translated one-line summary for that language. The row count must stay identical across all seven files.
+5. **Update the quick-routing table** in `SKILL.md` and in each README if the new skill changes the recommended first choice for a capability.
+6. **Refresh the diagrams only when categories or the routing flow change**, not for a single new entry. See 3.3.
+7. **Verify** before committing:
+
+   ```bash
+   # JSON validity, descending stars, and README/catalog agreement
+   python - <<'PY'
+   import json, re, pathlib
+   root = pathlib.Path('.')
+   data = json.loads((root / 'catalog.json').read_text(encoding='utf-8'))
+   entries = data['entries']
+   assert all(entries[i]['stars'] >= entries[i+1]['stars'] for i in range(len(entries)-1))
+   for readme in sorted(root.glob('README*.md')) + sorted((root / 'docs').glob('README*.md')):
+       rows = re.findall(r'^\| (\d+) \| \[([^\]]+)\]\(([^)]+)\) \| ([\d,]+) \|', readme.read_text(encoding='utf-8'), re.M)
+       assert len(rows) == len(entries), readme
+       for (_, name, _, stars), item in zip(rows, entries):
+           assert name == item['repo'] and int(stars.replace(',', '')) == item['stars'], (readme, name)
+   print('catalog and all READMEs are consistent')
+   PY
+   ```
+
+### 3.2 Updating star counts
+
+Star counts are a snapshot. Refresh them with:
+
+```bash
+gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=100" \
+  --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
+```
+
+Update the snapshot date in all seven READMEs and in `catalog.json` whenever you refresh. Keep the table order consistent with the new numbers.
+
+### 3.3 Regenerating the two SVG diagrams
+
+Both diagrams are authored with the Archify skill (`tt-a1i/archify`). For each language, copy the corresponding `candidate.json` under `.archify/`, translate every visible string (`label`, `sublabel`, `tag`, `meta.title`, phase/group/lane names, card text, and edge labels), set `meta.locale`, and add `meta.translations` for `diagram.description.architecture` and `diagram.description.workflow` so the SVG footer caption is localized too. Then run:
+
+```bash
+node <archify>/bin/archify.mjs finalize architecture <candidate.json> <hero.html> --quality showcase --json
+node <archify>/bin/archify.mjs finalize workflow <candidate.json> <workflow.html> --quality showcase --json
+node <archify>/bin/export-svg.mjs <hero.html> <staging>/banner.svg auto
+node <archify>/bin/export-svg.mjs <workflow.html> <staging>/workflow-install.svg auto
+```
+
+`export-svg.mjs` refuses to overwrite an existing file and publishes via a hard link. Export to a fresh path under `.archify/`, then move the result onto `assets/<name>.svg`; do not delete the old file first, because bulk deletion can be blocked by the host safety layer. Workflow diagrams whose labels grow in a given language may fail with `workflow/explicit-pin-conflict`; removing `fromSide`, `toSide`, and `bias` from the `e-blocked-rank` edge is the usual fix, and shortening that edge label (for example `de`: `Erneut`) resolves `composition/proper-crossing`.
+
+Use language-specific output names (for example `assets/banner.ja.svg`) and update the `<img src>` line in the matching README. From `docs/README.<lang>.md`, image and license links must use `../assets/` and `../LICENSE`. Do not edit exported SVG text by hand — regenerate from the candidate instead.
+
+### 3.4 Adding or updating a language README
+
+- Translation files live in `docs/`; the English default stays at the repository root.
+- Keep the same section order as `README.md`: hero, install, workflow figure, skill table, quick routing, inclusion criteria, data source, License.
+- Keep the seven language links at the hero consistent across all files.
+- The table row count, repository names, and star numbers must match `catalog.json` exactly.
+- The two `<img src>` references must point to that language's SVG versions.
+
+## 4. Repository conventions
+
+- Language of code/comments: English. Language of `catalog.json` summaries: Chinese (source of truth for translation).
+- Commit identity is governed by the existing Git `includeIf` configuration and global hooks; do not rewrite it.
+- For GitHub-authenticated operations, this repository uses the `justjavac` account. Run `gh auth switch --hostname github.com --user justjavac` and verify with `gh api user --jq .login` before any remote operation.
+- Never commit credentials, tokens, or `.archify/*` receipts. The `.gitignore` already excludes `.archify/*`.
+- Keep the MIT license notice intact.
