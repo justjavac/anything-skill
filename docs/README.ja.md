@@ -41,8 +41,6 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ![anything-skill workflow](../assets/workflow-install.ja.svg)
 
-<sub>インストール後のワークフロー図，[Archify](https://github.com/tt-a1i/archify) で生成。</sub>
-
 > リバースエンジニアリングやパケットキャプチャは法的な許可が必要です。未レビューのリモートインストールスクリプトは実行せず、認証情報を出力しません。
 
 ## 📚 スキル一覧
