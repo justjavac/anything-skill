@@ -7,42 +7,10 @@
 </p>
 
 <p align="center">
-  <strong>"무엇이든 X하기" 요청을 올바른 skill로 라우팅하고, 설치한 뒤 작업을 넘깁니다.</strong>
+  "무엇이든 X하기" 요청을 올바른 스킬로 매칭·설치·인계하는 라우터 메타 스킬 — 55개 Agent Skill 수록.
 </p>
-
-<p align="center">
-  임의의 앱 리버스 엔지니어링, 임의의 리소스 다운로드, 임의의 코드 분석, 임의의 문서 정리, 임의의 강좌 학습이 필요하신가요?<br />
-  이 스킬을 설치하고 Agent에게 요구사항을 말하면 55개 Agent Skill 중에서 매칭, 추천, 설치까지 수행합니다.
-</p>
-
-<p align="center">
-  <img src="../assets/banner.ko.svg" alt="anything-skill overview" width="900" />
-</p>
-
 
 </div>
-
-## 🚀 이 스킬 설치 방법
-
-이 저장소 자체가 설치 가능한 Agent Skill입니다. 루트의 `SKILL.md`가 라우팅 규칙을 정의하고 `catalog.json`이 기계 판독 카탈로그입니다.
-
-### 사용자가-human 경우
-
-```bash
-npx skills add justjavac/anything-skill
-```
-
-### AI Agent인 경우
-
-```text
-Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
-```
-
-### Anything Skill 동작 방식
-
-![anything-skill workflow](../assets/workflow-install.ko.svg)
-
-> 리버스 엔지니어링과 패킷 캡처는 법적 권한이 필요합니다. 검토되지 않은 원격 설치 스크립트를 실행하지 않고 자격 증명을 출력하지 않습니다.
 
 ## 📚 스킬 목록
 
@@ -108,6 +76,34 @@ Agent Skill, 스킬 팩, CLI + Skill, MCP 도구, 스킬 생성기를 포함한 
 | 54 | [leileqiTHU/reverse-cli-anything](https://github.com/leileqiTHU/reverse-cli-anything) | 8 | Skill | 리버스 | Reverse engineer closed-source desktop software into agent-ready CLIs; verified on CapCut and Axure |
 | 55 | [sshah03/resurrect-anything](https://github.com/sshah03/resurrect-anything) | 8 | Skill | 기타 | Bring back lost Flash games, dead sites and discontinued products from surviving traces |
 
+
+## 🚀 이 스킬 설치 방법
+
+이 저장소 자체가 설치 가능한 Agent Skill입니다. 루트의 `SKILL.md`가 라우팅 규칙을 정의하고 `catalog.json`이 기계 판독 카탈로그입니다.
+
+### 사용자가-human 경우
+
+```bash
+npx skills add justjavac/anything-skill
+```
+
+### AI Agent인 경우
+
+```text
+Please install anything-skill: read https://github.com/justjavac/anything-skill/blob/main/SKILL.md, follow its instructions to install, then reload the skill list and confirm anything-skill is available.
+```
+
+### Anything Skill 동작 방식
+
+1. **요청 분석**: 대상, 원하는 결과, 호스트 Agent, 제약, 권한을 확인합니다.
+2. **매칭 및 정렬**: `catalog.json`을 읽고 `intents`로 매칭한 뒤 적합도순으로 정렬합니다. star는 참고 신호일 뿐입니다.
+3. **확인**: 이유와 함께 후보 1~3개를 제시하고 확인을 기다립니다.
+4. **설치**: 확인 후 `npx skills add <owner>/<repo>`로 선택한 스킬을 설치합니다.
+5. **검증 및 인계**: 스킬이 로드되었는지 확인한 뒤 작업을 인계합니다. 실패하면 후보로 돌아갑니다.
+
+> 리버스 엔지니어링과 패킷 캡처는 법적 권한이 필요합니다. 검토되지 않은 원격 설치 스크립트를 실행하지 않고 자격 증명을 출력하지 않습니다.
+
+
 ## 🧭 용도별 빠른 라우팅
 
 | 하고 싶은 일 | 첫 선택 | 대안 |
@@ -122,6 +118,7 @@ Agent Skill, 스킬 팩, CLI + Skill, MCP 도구, 스킬 생성기를 포함한 
 | Agent Skill 생성 | `SkillAnything` | `anything-to-skill`, `Skill-Anything` |
 | 보안 / UI 품질 검토 | `safe-anything` | `unslop-anything` |
 
+
 ## ✅ 수록 기준
 
 1. 코딩 Agent(Claude Code, Codex, Cursor, WorkBuddy 등)용 설치 가능한 skill, 스킬 팩, CLI + Skill, MCP 도구.
@@ -129,6 +126,7 @@ Agent Skill, 스킬 팩, CLI + Skill, MCP 도구, 스킬 생성기를 포함한 
 3. 설치 및 사용 문서가 명확할 것. 논문 구현이나 Agent와 무관한 도구는 제외.
 
 **명시적 제외: 동명의 CV 모델(Segment Anything, Depth Anything, Edit Anything)과 AnythingLLM 같은 일반 앱.**
+
 
 ## 🔄 유지보수 및 데이터 출처
 
@@ -140,6 +138,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
 ```
 
 항목 추가 시 저장소 URL, 한 줄 요약, 능력 태그(`catalog.json`의 `intents`), 형태를 제공하고 모든 README에 star 순으로 삽입하세요. 자세한 내용은 `AGENTS.md`.
+
 
 ## 📄 라이선스
 
