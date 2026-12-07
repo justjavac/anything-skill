@@ -52,13 +52,13 @@ The list deliberately excludes similarly named computer-vision models (Segment A
      "repo": "owner/repo",
      "stars": 123,
      "form": "Skill/CLI",
-    "category": "Reverse engineering",
-    "intents": ["capability phrase", "another phrase"],
-    "summary": "One-sentence Chinese description"
-  }
-  ```
+     "category": "Reverse engineering",
+     "intents": ["capability phrase", "another phrase"],
+     "summary": "One-sentence Chinese description"
+   }
+   ```
 
-  Existing entries use Chinese category labels; preserve that convention when adding real data. `intents` are the router's primary lookup keys. Include both Chinese and English/common command phrases. Keep the array ordered by importance. Keep `entries` sorted by `stars` descending.
+   Existing entries use Chinese category and form labels in `catalog.json`; preserve that convention when adding real data. Localized labels in the READMEs are generated from those values. `intents` are the router's primary lookup keys. Include both Chinese and English/common command phrases. Keep the array ordered by importance. Keep `entries` sorted by `stars` descending.
 
 4. **Add a row to the table in every README** (`README.md` plus all `docs/README.<lang>.md`), inserted at the correct star position, with the translated one-line summary for that language. The row count must stay identical across all seven files.
 5. **Update the quick-routing table** in `SKILL.md` and in each README if the new skill changes the recommended first choice for a capability.
@@ -114,7 +114,7 @@ Use language-specific output names (for example `assets/banner.ja.svg`) and upda
 - Keep the same section order as `README.md`: hero, install, workflow figure, skill table, quick routing, inclusion criteria, data source, License.
 - Keep the seven language links at the hero consistent across all files.
 - The table row count, repository names, and star numbers must match `catalog.json` exactly.
-- The two `<img src>` references must point to that language's SVG versions.
+- Both image references (the `<img src>` hero and the workflow image) must point to that language's SVG versions.
 
 ## 4. Repository conventions
 
