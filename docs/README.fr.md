@@ -41,8 +41,6 @@ Please install anything-skill: read https://github.com/justjavac/anything-skill/
 
 ![anything-skill workflow](../assets/workflow-install.fr.svg)
 
-<sub>Workflow après installation généré avec [Archify](https://github.com/tt-a1i/archify).</sub>
-
 > La rétro-ingénierie et la capture de trafic nécessitent une autorisation légale. Ce skill n'exécute jamais de script distant non vérifié et n'affiche aucune donnée d'authentification.
 
 ## 📚 Liste des skills
