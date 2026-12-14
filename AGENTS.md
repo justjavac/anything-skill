@@ -22,8 +22,10 @@ The repository root contains:
 | `LICENSE` | MIT License, © 2026 justjavac |
 | `assets/banner.svg` | Architecture-style hero diagram (seven languages) |
 | `.archify/` | Archify working folders and receipts; ignored by Git |
+| `scripts/validate.py` | Local and CI validation for catalog, READMEs, assets, and the skill package |
+| `.github/workflows/validate.yml` | Runs validation and `skills` CLI discovery on push and pull requests |
 
-The READMEs put the 62-row skill list immediately after the hero so visitors see the catalog first. Between the hero and the list there is a collapsed `<details>` block holding the architecture diagram, a short explanation, and both install methods (`npx skills add` and the agent prompt). A fuller install section with the five-step routing flow stays after the list. There is no workflow diagram.
+The READMEs keep the hero compact and put the 62-row skill list directly after a collapsed `<details>` block, so visitors see the catalog quickly. That block holds the architecture diagram, a short explanation, and both install methods (`npx skills add` and the agent prompt). A fuller install section with the five-step routing flow stays after the list. There is no workflow diagram.
 
 The list deliberately excludes similarly named computer-vision models (Segment Anything, Depth Anything, Edit Anything) and non-agent applications (AnythingLLM). They are not Agent Skills.
 
@@ -40,7 +42,7 @@ The list deliberately excludes similarly named computer-vision models (Segment A
 
 ### 3.1 Adding a new `xxx-anything` repository
 
-1. **Check eligibility.** The repository must be an installable Agent Skill, skill pack, CLI + Skill, MCP tool, or skill generator for coding agents, and must follow the `xxx-anything` pattern (turning "any X" into a reusable capability). Reject CV models and unrelated apps.
+1. **Check eligibility.** Apply the capability test: the repository must turn "any X" into a reusable capability for coding agents, as an installable Agent Skill, skill pack, CLI + Skill, MCP tool, or skill generator. The `xxx-anything` naming pattern is common but not mandatory. Reject CV models, awesome indexes, tutorials, and unrelated apps.
 2. **Collect metadata** with the GitHub API:
 
    ```bash
@@ -60,7 +62,7 @@ The list deliberately excludes similarly named computer-vision models (Segment A
    }
    ```
 
-   Existing entries use Chinese category and form labels in `skills/anything-skill/catalog.json`; preserve that convention when adding real data. Localized labels in the READMEs are generated from those values. `intents` are the router's primary lookup keys. Include both Chinese and English/common command phrases. Keep the array ordered by importance. Keep `entries` sorted by `stars` descending.
+   Existing entries use Chinese category, form, `intents`, and summary values in `skills/anything-skill/catalog.json`; preserve that convention when adding real data. Localized labels in the READMEs are generated from those values. `intents` are the router's primary lookup keys: use concise Chinese capability phrases, and add English or command phrases when they improve matching. Keep the array ordered by importance. Keep `entries` sorted by `stars` descending, with the repo name as the tie-breaker.
 
 4. **Add a row to the table in every README** (`README.md` plus all `docs/README.<lang>.md`), inserted at the correct star position, with the translated one-line summary for that language. The row count must stay identical across all seven files.
 5. **Update the quick-routing table** in `skills/anything-skill/SKILL.md` and in each README if the new skill changes the recommended first choice for a capability.
@@ -68,21 +70,10 @@ The list deliberately excludes similarly named computer-vision models (Segment A
 7. **Verify** before committing:
 
    ```bash
-   # JSON validity, descending stars, and README/catalog agreement
-   python - <<'PY'
-   import json, re, pathlib
-   root = pathlib.Path('.')
-   data = json.loads((root / 'skills/anything-skill/catalog.json').read_text(encoding='utf-8'))
-   entries = data['entries']
-   assert all(entries[i]['stars'] >= entries[i+1]['stars'] for i in range(len(entries)-1))
-   for readme in sorted(root.glob('README*.md')) + sorted((root / 'docs').glob('README*.md')):
-       rows = re.findall(r'^\| (\d+) \| \[([^\]]+)\]\(([^)]+)\) \| ([\d,]+) \|', readme.read_text(encoding='utf-8'), re.M)
-       assert len(rows) == len(entries), readme
-       for (_, name, _, stars), item in zip(rows, entries):
-           assert name == item['repo'] and int(stars.replace(',', '')) == item['stars'], (readme, name)
-   print('catalog and all READMEs are consistent')
-   PY
+   python scripts/validate.py
    ```
+
+   This checks JSON validity, star ordering, README/catalog agreement, CRLF line endings, local links, SVG XML, frontmatter parsing, and the exact contents of `skills/anything-skill/`. The same command runs on every pull request via `.github/workflows/validate.yml`.
 
 ### 3.2 Updating star counts
 
@@ -93,7 +84,7 @@ gh api "search/repositories?q=anything+in:name&sort=stars&order=desc&per_page=10
   --jq '.items[] | [.full_name, .stargazers_count] | @tsv'
 ```
 
-Update the snapshot date in all seven READMEs and in `skills/anything-skill/catalog.json` whenever you refresh. Keep the table order consistent with the new numbers.
+Update the snapshot date in all seven READMEs, `skills/anything-skill/catalog.json`, and `skills/anything-skill/SKILL.md` whenever you refresh. Keep the table order consistent with the new numbers.
 
 ### 3.3 Regenerating the hero SVG
 
@@ -128,6 +119,12 @@ npx --yes skills add https://github.com/justjavac/anything-skill.git -l
 ```
 
 Expected output includes `Found 1 skill` and the complete `anything-skill` description. Run it from a scratch directory so nothing is installed into this repository.
+
+### 3.6 Continuous validation
+
+`scripts/validate.py` is the single source of truth for repository invariants. Run it locally before committing. `.github/workflows/validate.yml` runs the same script plus `npx --yes skills add "$GITHUB_WORKSPACE" -l` on pushes to `main` and on every pull request. Do not merge a pull request while any check is failing.
+
+When adding a new convention, add a check to `scripts/validate.py` first, then document it here. Keep the validator dependency-light: standard library plus PyYAML for exact frontmatter parsing.
 
 ## 4. Repository conventions
 
