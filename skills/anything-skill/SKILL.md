@@ -78,5 +78,5 @@ Confirm the skill appears in the host's skill list, then hand the concrete task 
 ## Boundaries and maintenance
 
 - Do not route to similarly named computer-vision projects (Segment Anything, Depth Anything, Edit Anything); they are not Agent Skills.
-- Star counts in `catalog.json` are a 2026-12-07 snapshot. New entries need a repository, summary, `intents`, and form, and must be inserted in descending star order. Refresh stars with `gh api repos/{owner}/{repo} --jq .stargazers_count`.
+- Star counts in `catalog.json` are a 2026-12-15 snapshot. New entries need a repository, summary, `intents`, and form, and must be inserted in descending star order. Refresh stars with `gh api repos/{owner}/{repo} --jq .stargazers_count`.
 - Routing and installation are subject to the host's permission policy. If an action is denied, stop and report it rather than working around it.
